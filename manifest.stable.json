@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "27.0",
-  "buildId": "27.0-5b50b420d6",
-  "generatedAt": "2026-11-29T05:07:53.167Z",
+  "buildId": "27.0-6c199d7cc0",
+  "generatedAt": "2026-11-29T05:29:30.292Z",
   "compatApi": 1,
   "killSwitch": false,
   "forceChannel": null,
@@ -40,9 +40,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.e2cf653f.bundle.js",
-      "sha256": "e2cf653fac5f86d78d8adc203140c6702f44c2b695ca38c9170b4dc36f70ee9b",
-      "bytes": 3678835,
+      "file": "bundles/phone-ui.c56a11e0.bundle.js",
+      "sha256": "c56a11e0bc492ac4c9b8d1b90f97b7f644c378ce5f52450159591012446f1b35",
+      "bytes": 3678911,
       "compatApi": 1,
       "critical": false,
       "lazy": false
