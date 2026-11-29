@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "27.0",
-  "buildId": "27.0-6c199d7cc0",
-  "generatedAt": "2026-11-29T05:29:30.292Z",
+  "buildId": "27.0-bb4a64bd5e",
+  "generatedAt": "2026-11-29T05:52:28.182Z",
   "compatApi": 1,
   "killSwitch": false,
   "forceChannel": null,
@@ -64,9 +64,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.7a5d4837.bundle.js",
-      "sha256": "7a5d48378ef2f8a3cfe36fe71bacf9baf3f67438ddfd6074e48640a9f113111d",
-      "bytes": 6813787,
+      "file": "bundles/panel-core.888acd67.bundle.js",
+      "sha256": "888acd67b2d5a14a5596f344284209054b75f2f43c4f62b4035d7bb9e4885a19",
+      "bytes": 6816837,
       "compatApi": 1,
       "critical": true,
       "lazy": false
