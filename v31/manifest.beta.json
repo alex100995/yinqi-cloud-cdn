@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "27.0",
-  "buildId": "27.0-f76c1d43cf",
-  "generatedAt": "2026-11-29T04:33:44.695Z",
+  "buildId": "27.0-5b50b420d6",
+  "generatedAt": "2026-11-29T05:07:53.167Z",
   "compatApi": 1,
   "killSwitch": false,
   "forceChannel": null,
@@ -40,9 +40,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.5e0a6065.bundle.js",
-      "sha256": "5e0a6065be8bfaea13cea16ac75df5a4223d696bad1ca5140830d952cb0bc6d3",
-      "bytes": 3678673,
+      "file": "bundles/phone-ui.e2cf653f.bundle.js",
+      "sha256": "e2cf653fac5f86d78d8adc203140c6702f44c2b695ca38c9170b4dc36f70ee9b",
+      "bytes": 3678835,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -64,9 +64,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.f504982c.bundle.js",
-      "sha256": "f504982c25879563f0f5d3a19d27cdfa629690b655114ff02d60bf63bd0690c1",
-      "bytes": 6813526,
+      "file": "bundles/panel-core.7a5d4837.bundle.js",
+      "sha256": "7a5d48378ef2f8a3cfe36fe71bacf9baf3f67438ddfd6074e48640a9f113111d",
+      "bytes": 6813787,
       "compatApi": 1,
       "critical": true,
       "lazy": false
