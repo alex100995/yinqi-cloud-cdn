@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "32.3",
-  "buildId": "32.3-4476917b78",
-  "generatedAt": "2026-12-01T08:59:34.908Z",
+  "buildId": "32.3-a82ee6faac",
+  "generatedAt": "2026-12-01T09:25:29.213Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "V32.3",
@@ -40,9 +40,9 @@
       "requiresPreinstalledMvu": true
     },
     "boot": {
-      "file": "bundles/boot.6bed71c8.bundle.js",
-      "sha256": "6bed71c85d22ca1ba65b91cb437e9a4ee04ba8acb702fb4ae2a772198171097e",
-      "bytes": 479014,
+      "file": "bundles/boot.1305ea29.bundle.js",
+      "sha256": "1305ea29e48b40b5338912eabc5da5ddd09ea2ced064098cab88ba265fdfb24b",
+      "bytes": 478614,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -56,9 +56,9 @@
       "lazy": false
     },
     "igs-upstream": {
-      "file": "bundles/igs-upstream.c1811d72.bundle.js",
-      "sha256": "c1811d72d8af32511914f7cf056f13360be0c8824a2afaecfa6431b6059efb4e",
-      "bytes": 4679692,
+      "file": "bundles/igs-upstream.2601c55d.bundle.js",
+      "sha256": "2601c55df2c963107c10eaad679f84bb0fca74819429d55ec44ff8a8540eec96",
+      "bytes": 4670305,
       "compatApi": 1,
       "critical": false,
       "lazy": true
@@ -72,9 +72,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.6a8f88d8.bundle.js",
-      "sha256": "6a8f88d80677d73a75535953bdaa2bbd3c4ab7638d423d3ca25405524b80c113",
-      "bytes": 7477080,
+      "file": "bundles/panel-core.c26b818e.bundle.js",
+      "sha256": "c26b818e2569a4cf40009e6f4070954eb2eba87c3a99b8122a4bc1386e26070e",
+      "bytes": 7476680,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -104,5 +104,5 @@
       "entryCount": 182
     }
   },
-  "sig": "1Zk9doX9m++1AJAM8cCIPNps63bMqiIWE88++bcb8cR7/H0uc8rgNqoKSvfVzQjtY7aTD7VQijKrliQuCxf4Pg=="
+  "sig": "b2kzhDqJgNH+Pftp+itglfWA3D9/CJlzM+5lSbLf4AF6GMqBRA+zj8TlGZkLmQ0AVgEEo6fj7mVl0WF7iXbOUg=="
 }
