@@ -2,12 +2,12 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "32.2",
-  "buildId": "32.2-bb6d33c494",
-  "generatedAt": "2026-12-01T07:26:33.478Z",
+  "version": "32.3",
+  "buildId": "32.3-4476917b78",
+  "generatedAt": "2026-12-01T08:59:34.908Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V32.2",
+  "changelogSummary": "V32.3",
   "requiresPreinstalledMvu": true,
   "offlineRecovery": {
     "includesMvuBundle": false,
@@ -40,17 +40,17 @@
       "requiresPreinstalledMvu": true
     },
     "boot": {
-      "file": "bundles/boot.bcdbc056.bundle.js",
-      "sha256": "bcdbc056d50fc1c97571f7410a08041cbad375d9379cb7e58308bfc35270a14b",
-      "bytes": 478954,
+      "file": "bundles/boot.6bed71c8.bundle.js",
+      "sha256": "6bed71c85d22ca1ba65b91cb437e9a4ee04ba8acb702fb4ae2a772198171097e",
+      "bytes": 479014,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.f91d7ff9.bundle.js",
-      "sha256": "f91d7ff9e08375d1a84b0beace88ff49b0edb8e02eb399e12bcf2a51fbaf7fef",
-      "bytes": 3827409,
+      "file": "bundles/phone-ui.1bc7e3d6.bundle.js",
+      "sha256": "1bc7e3d685e1131845dfb766d3fe5f41712aed38c4e85b48ddd3437cbb17377d",
+      "bytes": 3841860,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -72,9 +72,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.1a1ec222.bundle.js",
-      "sha256": "1a1ec222ba965ffd0711790f923ed462f224f5d638785ef782c6b48389e09db6",
-      "bytes": 7468008,
+      "file": "bundles/panel-core.6a8f88d8.bundle.js",
+      "sha256": "6a8f88d80677d73a75535953bdaa2bbd3c4ab7638d423d3ca25405524b80c113",
+      "bytes": 7477080,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -98,11 +98,11 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.f390525f.json",
-      "sha256": "f390525f346d452eedca656b224af643613165cf94c94a525c7187fc6838bac3",
+      "file": "bundles/worldbook.a8e462c7.json",
+      "sha256": "a8e462c7d99a03b08a4454604f8f9c610bae98d27e2dbc78b5bbc1f5ee2fce77",
       "bytes": 2181511,
       "entryCount": 182
     }
   },
-  "sig": "VxDAKrKs3ow5Z+UP8fZ/Ly36b02IzkTybYFN/m4ZFhWhft9PwVSfUT+UsZ0amHimmshPzymqY5TI8g5ml3VzqQ=="
+  "sig": "k8+1WdY0/HJIv61aavoqbp9QEV9gAlYkwANP3tVRS941IDXceoESOhDQX8y0YKtTrrxfFrj+wg5tz0vYFAF2xw=="
 }
