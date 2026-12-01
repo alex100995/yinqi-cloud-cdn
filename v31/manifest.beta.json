@@ -2,10 +2,15 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "27.0",
-  "buildId": "27.0-a1db1b3b5a",
-  "generatedAt": "2026-11-29T06:06:53.251Z",
+  "version": "32.1",
+  "buildId": "32.1-e8d4382649",
+  "generatedAt": "2026-12-01T02:08:59.299Z",
   "compatApi": 1,
+  "requiresPreinstalledMvu": true,
+  "offlineRecovery": {
+    "includesMvuBundle": false,
+    "requiresPreinstalledMvu": true
+  },
   "killSwitch": false,
   "forceChannel": null,
   "cdn": {
@@ -29,20 +34,21 @@
       "compatApi": 1,
       "critical": true,
       "isModule": true,
-      "lazy": false
+      "lazy": false,
+      "requiresPreinstalledMvu": true
     },
     "boot": {
-      "file": "bundles/boot.c956d305.bundle.js",
-      "sha256": "c956d30521b527b86a37d5c3bbf20850c3d65af43cffc0af038c945f33f5d0a2",
-      "bytes": 448786,
+      "file": "bundles/boot.bcdbc056.bundle.js",
+      "sha256": "bcdbc056d50fc1c97571f7410a08041cbad375d9379cb7e58308bfc35270a14b",
+      "bytes": 478954,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.bf0fca04.bundle.js",
-      "sha256": "bf0fca04c5ff3a43b49a452fd6d7115c9fd0aaf5d47677bc3d6928e1dec7135d",
-      "bytes": 3680626,
+      "file": "bundles/phone-ui.93da5efa.bundle.js",
+      "sha256": "93da5efad7dc959bae05cb617fcc16b8d07d0e64bb26659cb4b5e834df2a0160",
+      "bytes": 3820884,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -56,43 +62,37 @@
       "lazy": true
     },
     "simulation-upstream": {
-      "file": "bundles/simulation-upstream.a0019612.bundle.js",
-      "sha256": "a001961235884038abdafd799099aa01aad530be5625175b2a6c360aca4b79be",
-      "bytes": 2585391,
+      "file": "bundles/simulation-upstream.3d1d3957.bundle.js",
+      "sha256": "3d1d3957045f27b2f182324fcd52099d9cf60c715f1046156085ad5850748d90",
+      "bytes": 2588188,
       "compatApi": 1,
       "critical": false,
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.4608cf11.bundle.js",
-      "sha256": "4608cf11ea826c21c9ab0df5569bd4bbb16c5c9d78b89eb12c5222fa108dbae9",
-      "bytes": 6828209,
+      "file": "bundles/panel-core.2450d763.bundle.js",
+      "sha256": "2450d7635e1936d822b1e4af2f3469abdd0a28ef868c94791b6eb88ccb786c06",
+      "bytes": 7414247,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.48605077.bundle.js",
-      "sha256": "48605077c038939f3dab1eff723c728683ff7653902f7d7915e32d44c2c9402d",
-      "bytes": 217594,
+      "file": "bundles/dialogue-v71.34b315f1.bundle.js",
+      "sha256": "34b315f18f487d6954cc5721189e13b0f48f68449d6e5a8a461e75146bdacd8e",
+      "bytes": 220296,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.3dfcf8bb.bundle.js",
-      "sha256": "3dfcf8bbd6d6fe6d7cdcfec649900b09c6c318d7579e533547cd330217a72d07",
-      "bytes": 42691,
+      "file": "bundles/bubble-lite.924621a8.bundle.js",
+      "sha256": "924621a8fd91e10a931bd6056d4febfdf79396bffb838256509bde57c6df861a",
+      "bytes": 113270,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     }
   },
-  "assets": {
-    "defaultAvatars": {
-      "file": "bundles/default-avatars.json",
-      "sha256": "ea4136ed1066adc239b7c57627cc9fcd55a4c0614316e5c74c7fc4bcd36d89b1",
-      "bytes": 494892
-    }
-  }
+  "assets": {}
 }
