@@ -3,11 +3,11 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "32.2",
-  "buildId": "32.2-47d983a5e8",
-  "generatedAt": "2026-12-01T04:13:23.262Z",
+  "buildId": "32.2-bb6d33c494",
+  "generatedAt": "2026-12-01T07:26:33.478Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V32.2：玩家手动热更新（不点维持老版本）、182条世界书同步热更与双回滚、ECDSA P-256 离线签名防篡改",
+  "changelogSummary": "V32.2",
   "requiresPreinstalledMvu": true,
   "offlineRecovery": {
     "includesMvuBundle": false,
@@ -48,9 +48,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.93da5efa.bundle.js",
-      "sha256": "93da5efad7dc959bae05cb617fcc16b8d07d0e64bb26659cb4b5e834df2a0160",
-      "bytes": 3820884,
+      "file": "bundles/phone-ui.f91d7ff9.bundle.js",
+      "sha256": "f91d7ff9e08375d1a84b0beace88ff49b0edb8e02eb399e12bcf2a51fbaf7fef",
+      "bytes": 3827409,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -72,9 +72,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.91316d71.bundle.js",
-      "sha256": "91316d7101a5d102e27e487fd704c63edf4b3b855860f40b34d1602eae85ee11",
-      "bytes": 7445624,
+      "file": "bundles/panel-core.1a1ec222.bundle.js",
+      "sha256": "1a1ec222ba965ffd0711790f923ed462f224f5d638785ef782c6b48389e09db6",
+      "bytes": 7468008,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -98,11 +98,11 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.c6c43815.json",
-      "sha256": "c6c43815d2b2644812e44ebeb66169a7399cbab8fbf4a130ca0ce7393780c724",
-      "bytes": 2180506,
+      "file": "bundles/worldbook.f390525f.json",
+      "sha256": "f390525f346d452eedca656b224af643613165cf94c94a525c7187fc6838bac3",
+      "bytes": 2181511,
       "entryCount": 182
     }
   },
-  "sig": "F0rPdjTm0zNRDvXk9cKd0e7tCi16LU2mSvK2168QLyOnYmuiZewbm+DQJL0Kpme0HCEOAwSS1g2heRGr3LioiA=="
+  "sig": "VxDAKrKs3ow5Z+UP8fZ/Ly36b02IzkTybYFN/m4ZFhWhft9PwVSfUT+UsZ0amHimmshPzymqY5TI8g5ml3VzqQ=="
 }
