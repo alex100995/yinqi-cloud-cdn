@@ -2,10 +2,12 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "32.1",
-  "buildId": "32.1-e8d4382649",
-  "generatedAt": "2026-12-01T02:08:59.299Z",
+  "version": "32.2",
+  "buildId": "32.2-47d983a5e8",
+  "generatedAt": "2026-12-01T04:13:23.262Z",
   "compatApi": 1,
+  "updateMode": "manual",
+  "changelogSummary": "V32.2：玩家手动热更新（不点维持老版本）、182条世界书同步热更与双回滚、ECDSA P-256 离线签名防篡改",
   "requiresPreinstalledMvu": true,
   "offlineRecovery": {
     "includesMvuBundle": false,
@@ -70,9 +72,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.2450d763.bundle.js",
-      "sha256": "2450d7635e1936d822b1e4af2f3469abdd0a28ef868c94791b6eb88ccb786c06",
-      "bytes": 7414247,
+      "file": "bundles/panel-core.91316d71.bundle.js",
+      "sha256": "91316d7101a5d102e27e487fd704c63edf4b3b855860f40b34d1602eae85ee11",
+      "bytes": 7445624,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -94,5 +96,13 @@
       "lazy": false
     }
   },
-  "assets": {}
+  "assets": {
+    "worldbook": {
+      "file": "bundles/worldbook.c6c43815.json",
+      "sha256": "c6c43815d2b2644812e44ebeb66169a7399cbab8fbf4a130ca0ce7393780c724",
+      "bytes": 2180506,
+      "entryCount": 182
+    }
+  },
+  "sig": "F0rPdjTm0zNRDvXk9cKd0e7tCi16LU2mSvK2168QLyOnYmuiZewbm+DQJL0Kpme0HCEOAwSS1g2heRGr3LioiA=="
 }
