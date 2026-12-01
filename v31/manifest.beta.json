@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "32.3",
-  "buildId": "32.3-a82ee6faac",
-  "generatedAt": "2026-12-01T09:25:29.213Z",
+  "buildId": "32.3-3c89c5312e",
+  "generatedAt": "2026-12-01T09:57:15.188Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "V32.3",
@@ -16,7 +16,7 @@
   "killSwitch": false,
   "forceChannel": null,
   "cdn": {
-    "primary": "",
+    "primary": "https://alex100995.github.io/yinqi-cloud-cdn",
     "jsdelivrMirrors": [
       "https://gcore.jsdelivr.net",
       "https://testingcf.jsdelivr.net",
@@ -72,9 +72,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.c26b818e.bundle.js",
-      "sha256": "c26b818e2569a4cf40009e6f4070954eb2eba87c3a99b8122a4bc1386e26070e",
-      "bytes": 7476680,
+      "file": "bundles/panel-core.e2297495.bundle.js",
+      "sha256": "e22974956d9e5088078df903aad37e0d6e3e5148f4617391b4e26fc6bbbc91dc",
+      "bytes": 7479549,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -104,5 +104,5 @@
       "entryCount": 182
     }
   },
-  "sig": "skzfYkUOx1L+UZim0+lu9apmhp58HkaOHtF9txvW0Frya7dRxOaHK029D0nWr3bdiNqr4i2L/CoAP+WNm3CZxQ=="
+  "sig": "zhVcov5pe1GpSHMV+VCwbsULoJBXQ/PcS5ZK6KPe/LE3e2zntI68xac/hVTDrtOVxSkHBg/k6rI/xiG7evnycw=="
 }
