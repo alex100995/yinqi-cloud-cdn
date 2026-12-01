@@ -2,12 +2,12 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "32.3",
-  "buildId": "32.3-3c89c5312e",
-  "generatedAt": "2026-12-01T09:57:15.188Z",
+  "version": "32.4",
+  "buildId": "32.4-cf87f18606",
+  "generatedAt": "2026-12-01T14:02:23.892Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V32.3",
+  "changelogSummary": "V32.4 全仓交叉终审与系统级加固：气泡CG真原位+0025补丁、栈式机器块剥离与拒答熔断、相册衣柜级联与冷启护栏、抵偿撤回防刷点与称号语义反哺、182条世界书抛光与云端全节点门禁",
   "requiresPreinstalledMvu": true,
   "offlineRecovery": {
     "includesMvuBundle": false,
@@ -40,25 +40,25 @@
       "requiresPreinstalledMvu": true
     },
     "boot": {
-      "file": "bundles/boot.1305ea29.bundle.js",
-      "sha256": "1305ea29e48b40b5338912eabc5da5ddd09ea2ced064098cab88ba265fdfb24b",
-      "bytes": 478614,
+      "file": "bundles/boot.ce4c09a6.bundle.js",
+      "sha256": "ce4c09a64bd70f703fe6bcf6f6d1e329288ca524916b4f88f8ac10d4091ac35d",
+      "bytes": 483470,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.1bc7e3d6.bundle.js",
-      "sha256": "1bc7e3d685e1131845dfb766d3fe5f41712aed38c4e85b48ddd3437cbb17377d",
-      "bytes": 3841860,
+      "file": "bundles/phone-ui.7637b5c3.bundle.js",
+      "sha256": "7637b5c3d6ff2b20c57859ab3e103a31a8ffb99a4c00363214af3e86f752af20",
+      "bytes": 3864432,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "igs-upstream": {
-      "file": "bundles/igs-upstream.2601c55d.bundle.js",
-      "sha256": "2601c55df2c963107c10eaad679f84bb0fca74819429d55ec44ff8a8540eec96",
-      "bytes": 4670305,
+      "file": "bundles/igs-upstream.6a8f5822.bundle.js",
+      "sha256": "6a8f58225927d3f0896081f56c0150516c2c3fc282fa49d78ca38f9a36595529",
+      "bytes": 4670682,
       "compatApi": 1,
       "critical": false,
       "lazy": true
@@ -72,25 +72,25 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.e2297495.bundle.js",
-      "sha256": "e22974956d9e5088078df903aad37e0d6e3e5148f4617391b4e26fc6bbbc91dc",
-      "bytes": 7479549,
+      "file": "bundles/panel-core.b8f06282.bundle.js",
+      "sha256": "b8f062825886daa659207ffbd40a579d626e2d37fcece2e435b70c296382c5af",
+      "bytes": 7516505,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.34b315f1.bundle.js",
-      "sha256": "34b315f18f487d6954cc5721189e13b0f48f68449d6e5a8a461e75146bdacd8e",
-      "bytes": 220296,
+      "file": "bundles/dialogue-v71.e672614c.bundle.js",
+      "sha256": "e672614cd860a131b75808bd887a2ecdbb61a4acf61f5554ad8b4bff74ff9d33",
+      "bytes": 224354,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.924621a8.bundle.js",
-      "sha256": "924621a8fd91e10a931bd6056d4febfdf79396bffb838256509bde57c6df861a",
-      "bytes": 113270,
+      "file": "bundles/bubble-lite.6d5ad7ee.bundle.js",
+      "sha256": "6d5ad7eed63ee7afb81f15f0a5bcc7a5e4b90516ddd77e2ce0c46f3ae752998e",
+      "bytes": 114353,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -98,11 +98,11 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.a8e462c7.json",
-      "sha256": "a8e462c7d99a03b08a4454604f8f9c610bae98d27e2dbc78b5bbc1f5ee2fce77",
-      "bytes": 2181511,
+      "file": "bundles/worldbook.e54610f2.json",
+      "sha256": "e54610f298632013b08f02f123f4c49e2bd16ab91c89f03c24d0b09f3d629b54",
+      "bytes": 2193177,
       "entryCount": 182
     }
   },
-  "sig": "zhVcov5pe1GpSHMV+VCwbsULoJBXQ/PcS5ZK6KPe/LE3e2zntI68xac/hVTDrtOVxSkHBg/k6rI/xiG7evnycw=="
+  "sig": "ewTIQxOR+eyWthi/aIEGHdi+oeZAaWCI6f0y3r9clD99c8aZNT4TmfBTzGxqKHltwqXLxE+jLVLXmi0dsAhD9g=="
 }
