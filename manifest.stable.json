@@ -2,16 +2,22 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "32.5",
-  "buildId": "32.5-285ebc69a8",
-  "generatedAt": "2026-12-02T04:27:31.796Z",
+  "version": "32.6",
+  "buildId": "32.6-a4b11a934c",
+  "generatedAt": "2026-12-02T10:10:34.286Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V32.5 正式版：6982官方NAI5图包适配(兼容老版5712包)、气泡立绘头像、固定CG张数与双端重试、MVU动态字典自愈、Gal设置/宽屏修复、DNA保存/Google官Key400/小手机重绘/局域网加载/情敌节奏全面优化",
-  "requiresPreinstalledMvu": true,
+  "changelogSummary": "支持3大底座脚本与角色正则/壳层99%全覆盖热更新及三合一回滚；上线Cloudflare R2双桶6982张全量云图床免导包秒开；新增顶部状态栏新版提醒徽标与多行更新说明；根治热更新导致连环任务中断、旧云端卡MVU动态写键报错并支持记忆伏笔/认知一键删除",
+  "changelogItems": [
+    "支持3大底座脚本与角色正则/壳层99%全覆盖热更新及三合一回滚",
+    "上线Cloudflare R2双桶6982张全量云图床免导包秒开",
+    "新增顶部状态栏新版提醒徽标与多行更新说明",
+    "根治热更新导致连环任务中断、旧云端卡MVU动态写键报错并支持记忆伏笔/认知一键删除"
+  ],
+  "requiresPreinstalledMvu": false,
   "offlineRecovery": {
-    "includesMvuBundle": false,
-    "requiresPreinstalledMvu": true
+    "includesMvuBundle": true,
+    "requiresPreinstalledMvu": false
   },
   "killSwitch": false,
   "forceChannel": null,
@@ -25,32 +31,50 @@
   },
   "bundles": {
     "mvu-zod": {
-      "file": null,
+      "file": "bundles/mvu-zod.cc33033a.bundle.js",
       "mirrors": [
         "https://gcore.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js",
         "https://testingcf.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js",
         "https://fastly.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js"
       ],
-      "sha256": "",
-      "bytes": 90,
+      "sha256": "cc33033a2f9886d0eb5e2231f862faeee8be29bd44890e38b815983269ddfdaa",
+      "bytes": 611623,
       "compatApi": 1,
       "critical": true,
       "isModule": true,
       "lazy": false,
-      "requiresPreinstalledMvu": true
+      "requiresPreinstalledMvu": false
+    },
+    "schema-design": {
+      "file": "bundles/schema-design.932baa39.bundle.js",
+      "sha256": "932baa39bfce4fdd64cfe2026d5e81b7e1891b459371dd19015ec815ace0203c",
+      "bytes": 50472,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    },
+    "value-guard": {
+      "file": "bundles/value-guard.8e0d7ea2.bundle.js",
+      "sha256": "8e0d7ea2ebabe9a8cd61d1fcc1a9844caacf0677524d1202e7fdbb058f47f6eb",
+      "bytes": 91635,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.e871a721.bundle.js",
-      "sha256": "e871a7214d51b597fdc14efdf6308b5dfed720f923ded86c71ce2ed1826b5574",
-      "bytes": 493316,
+      "file": "bundles/boot.e65b4a89.bundle.js",
+      "sha256": "e65b4a89664fc46ff709dddd15d800d6101411bbdbca36baaac5378a83d9f9c5",
+      "bytes": 498245,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.094d118e.bundle.js",
-      "sha256": "094d118e50b9d7b411533be1f596ce53ab3bd714ca48a42953fc71bc8d2f3aac",
-      "bytes": 3912007,
+      "file": "bundles/phone-ui.9849df47.bundle.js",
+      "sha256": "9849df4773ffce182b246d1b05735e5c0880fa681470506fac7575ac4ac66df9",
+      "bytes": 3916652,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -72,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.85665e63.bundle.js",
-      "sha256": "85665e638419f954d78fc787cadfaa6d508bbf8a15226ba4b2639dd0d643e803",
-      "bytes": 7563292,
+      "file": "bundles/panel-core.ba2d5125.bundle.js",
+      "sha256": "ba2d512551d71191aec2ae867a61edeae3d72231c82dfbab76197032e569f17c",
+      "bytes": 7643471,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -94,15 +118,42 @@
       "compatApi": 1,
       "critical": false,
       "lazy": false
+    },
+    "pojia-relocate": {
+      "file": "bundles/pojia-relocate.1939b6b2.bundle.js",
+      "sha256": "1939b6b288870edbda97a1b38769c53b01748183a679fd95d1a298fbcc89c80e",
+      "bytes": 1974,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
     }
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.7bb46c09.json",
-      "sha256": "7bb46c097f2635ac7a99485013844b8f660eebfb276957f2e3481866a980590f",
+      "file": "bundles/worldbook.a125da2c.json",
+      "sha256": "a125da2c005a29b69903537b072b51cc91610f1008966817bd4cb1774d955938",
       "bytes": 2193297,
       "entryCount": 182
+    },
+    "cardShell": {
+      "file": "bundles/card-shell.a46a22e4.json",
+      "sha256": "a46a22e4d77efa2eb36bada7a0e14bf52d1d1d2f6d670595b50ce38ce8a95a0e",
+      "bytes": 241576,
+      "version": "32.6",
+      "regexCount": 34
+    },
+    "cloudMedia": {
+      "sfwMirrors": [
+        "https://sfw.66008822.xyz"
+      ],
+      "nsfwMirrors": [
+        "https://nsfw.66008822.xyz"
+      ],
+      "catalogFile": "v2/catalog/runtime_catalog.fc49847d.json",
+      "catalogSha256": "fc49847dbb4b6bd007567d0ec92acd300e668e8228b5d05c1771705056848633",
+      "assetCount": 6982
     }
   },
-  "sig": "aA+6S7AhwJO7tRS9D2H70PNxLKqjSV8I19YqKn7uGNCxAeGJpHgHsvOBOP2HUczNErL8Vy37u+lJf2IYjUDS9w=="
+  "sig": "nnu3/f/eWO0jN04WUS5aPZJIFMazk9+KXiUnlny7hfkrbd1QtIb2HxZl7BQPjs+Up0xJRvi4oJ9Uiu0uOl4r4Q=="
 }
