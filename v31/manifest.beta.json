@@ -2,17 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "32.6",
-  "buildId": "32.6-a4b11a934c",
-  "generatedAt": "2026-12-02T10:10:34.286Z",
+  "version": "32.7",
+  "buildId": "32.7-e1dbe168da",
+  "generatedAt": "2026-12-02T17:25:02.177Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "支持3大底座脚本与角色正则/壳层99%全覆盖热更新及三合一回滚；上线Cloudflare R2双桶6982张全量云图床免导包秒开；新增顶部状态栏新版提醒徽标与多行更新说明；根治热更新导致连环任务中断、旧云端卡MVU动态写键报错并支持记忆伏笔/认知一键删除",
+  "changelogSummary": "修复R2云图床冷启动自动连线与老离线包无缝混血；根治弱网panel-core中断与非HTTPS云酒馆Gal消失；修复手机气泡姓名/情绪胶囊右偏与流式跳动；修复PC宽屏膝上立绘悬空、Gal立绘位置与小手机DNA保存失败(快照280KB防413并保黄毛rivals)；根治在途任务更新蒸发、修正通用角色匹配锁定、新素材自动入库及97颗X级种子续接",
   "changelogItems": [
-    "支持3大底座脚本与角色正则/壳层99%全覆盖热更新及三合一回滚",
-    "上线Cloudflare R2双桶6982张全量云图床免导包秒开",
-    "新增顶部状态栏新版提醒徽标与多行更新说明",
-    "根治热更新导致连环任务中断、旧云端卡MVU动态写键报错并支持记忆伏笔/认知一键删除"
+    "修复R2云图床冷启动自动连线与老离线包无缝混血",
+    "根治弱网panel-core中断与非HTTPS云酒馆Gal消失",
+    "修复手机气泡姓名/情绪胶囊右偏与流式跳动",
+    "修复PC宽屏膝上立绘悬空、Gal立绘位置与小手机DNA保存失败(快照280KB防413并保黄毛rivals)",
+    "根治在途任务更新蒸发、修正通用角色匹配锁定、新素材自动入库及97颗X级种子续接"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -55,34 +56,34 @@
       "baseSeedFallback": true
     },
     "value-guard": {
-      "file": "bundles/value-guard.8e0d7ea2.bundle.js",
-      "sha256": "8e0d7ea2ebabe9a8cd61d1fcc1a9844caacf0677524d1202e7fdbb058f47f6eb",
-      "bytes": 91635,
+      "file": "bundles/value-guard.ef62e4b1.bundle.js",
+      "sha256": "ef62e4b18e51e62514f88dd21e331351df43d31bdf2401f19f11466558685ef8",
+      "bytes": 96834,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.e65b4a89.bundle.js",
-      "sha256": "e65b4a89664fc46ff709dddd15d800d6101411bbdbca36baaac5378a83d9f9c5",
-      "bytes": 498245,
+      "file": "bundles/boot.040de388.bundle.js",
+      "sha256": "040de38826e1f8d6e8d11d46bcd07d12fded9b0e6100c6bde645ff7682d11f15",
+      "bytes": 503147,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.9849df47.bundle.js",
-      "sha256": "9849df4773ffce182b246d1b05735e5c0880fa681470506fac7575ac4ac66df9",
-      "bytes": 3916652,
+      "file": "bundles/phone-ui.77e0fc58.bundle.js",
+      "sha256": "77e0fc581778e5d6bb8f4d91ada211c562b8bbe40635ab39d00998da788855a5",
+      "bytes": 3937545,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "igs-upstream": {
-      "file": "bundles/igs-upstream.28eda22d.bundle.js",
-      "sha256": "28eda22d54b98567e415209769c3077f8afac7994372f7cc61c7e044605d1d1d",
-      "bytes": 4682212,
+      "file": "bundles/igs-upstream.2a48738f.bundle.js",
+      "sha256": "2a48738f09d87fad33c563309c5e84a0c3b11499ef2bf51dbec0d08b13a0b5f5",
+      "bytes": 4686446,
       "compatApi": 1,
       "critical": false,
       "lazy": true
@@ -96,25 +97,25 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.ba2d5125.bundle.js",
-      "sha256": "ba2d512551d71191aec2ae867a61edeae3d72231c82dfbab76197032e569f17c",
-      "bytes": 7643471,
+      "file": "bundles/panel-core.4e469d66.bundle.js",
+      "sha256": "4e469d66a3c93d4680e3405dc0983673dd45519ae917b17e5913bdec1ea5b7ef",
+      "bytes": 7690705,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.ef735e3f.bundle.js",
-      "sha256": "ef735e3f80483666e22e3758999d4f0aaba4b7500284ceba7c7f938bd072d870",
-      "bytes": 224632,
+      "file": "bundles/dialogue-v71.84d122f9.bundle.js",
+      "sha256": "84d122f98017cee2fb989765997925aa4342058b4f14bf89c20f4638dc4949ec",
+      "bytes": 224692,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.c1272d5b.bundle.js",
-      "sha256": "c1272d5be07ff92b2f04e629cc31b1bef3a84240d33089b530b29630573d98c2",
-      "bytes": 120412,
+      "file": "bundles/bubble-lite.7a1d21eb.bundle.js",
+      "sha256": "7a1d21eb71df2d8a72f48d2b8b1a14c51382a01f3b24fc390869f2e254ad2ac2",
+      "bytes": 131095,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -131,16 +132,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.a125da2c.json",
-      "sha256": "a125da2c005a29b69903537b072b51cc91610f1008966817bd4cb1774d955938",
-      "bytes": 2193297,
+      "file": "bundles/worldbook.954e35fa.json",
+      "sha256": "954e35faa02c5d4a0a0836b5e640d1782a0d05c37006497e9804d4f8f21a3af7",
+      "bytes": 2193954,
       "entryCount": 182
     },
     "cardShell": {
-      "file": "bundles/card-shell.a46a22e4.json",
-      "sha256": "a46a22e4d77efa2eb36bada7a0e14bf52d1d1d2f6d670595b50ce38ce8a95a0e",
-      "bytes": 241576,
-      "version": "32.6",
+      "file": "bundles/card-shell.5d1cfd8c.json",
+      "sha256": "5d1cfd8c7797c1bcbfe537e97faf079197934ca64f6e7ae8181a2fe296308926",
+      "bytes": 246993,
+      "version": "32.7",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -155,5 +156,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "t14ZbBXFa2Os4XDFM3RtCmmFrWRYTWehliq7lc8zwCfqC8n1Dm5oG3m41SMzAusruJoR0f3otEWfWdL4nicFug=="
+  "sig": "EnjG2EAOXPOZGcsddvgMswfj39Z1kurE43QHc1lHeALxfGa0a4S3D0Uc0z07HwY6lbyUg6q8Gj1w7Idnyl7g9g=="
 }
