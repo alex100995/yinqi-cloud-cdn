@@ -2,18 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "32.7",
-  "buildId": "32.7-e1dbe168da",
-  "generatedAt": "2026-12-02T17:25:02.177Z",
+  "version": "32.8",
+  "buildId": "32.8-1384931021",
+  "generatedAt": "2026-12-03T02:11:15.023Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复R2云图床冷启动自动连线与老离线包无缝混血；根治弱网panel-core中断与非HTTPS云酒馆Gal消失；修复手机气泡姓名/情绪胶囊右偏与流式跳动；修复PC宽屏膝上立绘悬空、Gal立绘位置与小手机DNA保存失败(快照280KB防413并保黄毛rivals)；根治在途任务更新蒸发、修正通用角色匹配锁定、新素材自动入库及97颗X级种子续接",
+  "changelogSummary": "375套非默认换装与半脱/全裸立绘四源解锁；男医生硬性别防火墙根治通用角色错配；CG插图废除跨段克隆并融合老版高张力提示词、原句anchor落段与身体NSFW DNA；修复关闭Gal后生图自动重弹、跨角色卡gal-char污染、旧镜像版本倒挂误报、未启用生图底栏框及向导切MVU假绿",
   "changelogItems": [
-    "修复R2云图床冷启动自动连线与老离线包无缝混血",
-    "根治弱网panel-core中断与非HTTPS云酒馆Gal消失",
-    "修复手机气泡姓名/情绪胶囊右偏与流式跳动",
-    "修复PC宽屏膝上立绘悬空、Gal立绘位置与小手机DNA保存失败(快照280KB防413并保黄毛rivals)",
-    "根治在途任务更新蒸发、修正通用角色匹配锁定、新素材自动入库及97颗X级种子续接"
+    "375套非默认换装与半脱/全裸立绘四源解锁",
+    "男医生硬性别防火墙根治通用角色错配",
+    "CG插图废除跨段克隆并融合老版高张力提示词、原句anchor落段与身体NSFW DNA",
+    "修复关闭Gal后生图自动重弹、跨角色卡gal-char污染、旧镜像版本倒挂误报、未启用生图底栏框及向导切MVU假绿"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -65,25 +64,25 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.040de388.bundle.js",
-      "sha256": "040de38826e1f8d6e8d11d46bcd07d12fded9b0e6100c6bde645ff7682d11f15",
-      "bytes": 503147,
+      "file": "bundles/boot.b959d20a.bundle.js",
+      "sha256": "b959d20a626ca3af5537fb98690cecb4cb27214cf659d962fe16773bc95f415e",
+      "bytes": 511635,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.77e0fc58.bundle.js",
-      "sha256": "77e0fc581778e5d6bb8f4d91ada211c562b8bbe40635ab39d00998da788855a5",
-      "bytes": 3937545,
+      "file": "bundles/phone-ui.4da19964.bundle.js",
+      "sha256": "4da199647825e2a5ceb344a3642e1a5f7e864f9b8505ec85d8d3a06b5584af77",
+      "bytes": 3989629,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "igs-upstream": {
-      "file": "bundles/igs-upstream.2a48738f.bundle.js",
-      "sha256": "2a48738f09d87fad33c563309c5e84a0c3b11499ef2bf51dbec0d08b13a0b5f5",
-      "bytes": 4686446,
+      "file": "bundles/igs-upstream.a38f81c9.bundle.js",
+      "sha256": "a38f81c9dd9f3f8e674f60e827b8d1877d89a424d7da34c4d77152d80289e406",
+      "bytes": 4694747,
       "compatApi": 1,
       "critical": false,
       "lazy": true
@@ -97,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.4e469d66.bundle.js",
-      "sha256": "4e469d66a3c93d4680e3405dc0983673dd45519ae917b17e5913bdec1ea5b7ef",
-      "bytes": 7690705,
+      "file": "bundles/panel-core.86d7cf36.bundle.js",
+      "sha256": "86d7cf364e1d23cba7db0d2105e7009bef62fc95e7f3eea3bdb987d19bb92986",
+      "bytes": 7758160,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -113,9 +112,9 @@
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.7a1d21eb.bundle.js",
-      "sha256": "7a1d21eb71df2d8a72f48d2b8b1a14c51382a01f3b24fc390869f2e254ad2ac2",
-      "bytes": 131095,
+      "file": "bundles/bubble-lite.1455135e.bundle.js",
+      "sha256": "1455135ee5da66173769ec723186e81f94d6bbeb9f059fe27bb589bb76463c11",
+      "bytes": 147220,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -132,16 +131,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.954e35fa.json",
-      "sha256": "954e35faa02c5d4a0a0836b5e640d1782a0d05c37006497e9804d4f8f21a3af7",
+      "file": "bundles/worldbook.ce53b3e3.json",
+      "sha256": "ce53b3e3571b1fb92f20be30e979d953c3a254f50ad8a4a699555b64457b2de0",
       "bytes": 2193954,
       "entryCount": 182
     },
     "cardShell": {
-      "file": "bundles/card-shell.5d1cfd8c.json",
-      "sha256": "5d1cfd8c7797c1bcbfe537e97faf079197934ca64f6e7ae8181a2fe296308926",
-      "bytes": 246993,
-      "version": "32.7",
+      "file": "bundles/card-shell.4a227e82.json",
+      "sha256": "4a227e823e3f4b0684acae2b619efeae770950733afab2531004608bc32560ca",
+      "bytes": 246470,
+      "version": "32.8",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -156,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "Ud0TpmXDV/dSvU50kHtkLaGoA5phOqYRMk48LbrrWa8ntGNOaGRv1MgY5shxOUIx2vuA2VI4dC64K4HcOPK85Q=="
+  "sig": "9SkvrWRDnhZ3sHunz/DuHCTmsKTL2tUD6OV6I+iQxX+r1+CI2o5ZzE7kQgjjifDSJ8tDOwuFvL+v5O0e31TZqw=="
 }
