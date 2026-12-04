@@ -2,15 +2,14 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "32.9",
-  "buildId": "32.9-2d72a4001c",
-  "generatedAt": "2026-12-04T04:26:36.299Z",
+  "version": "33.0",
+  "buildId": "33.0-0b57f06189",
+  "generatedAt": "2026-12-04T09:58:00.195Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "新增自定义主角人设三端打通、主角装备栏5套装换装与防唐突裸奔、自传立绘优先及一键停用官方图库、打开卡默认是否进Gal开关、赏金自选任务选人与连环过往记录；根治开卡2G内存死循环、CG失败框闪烁、小手机正文无限月读、渗透网友转现实双号及任务选装死锁",
+  "changelogSummary": "V33.0",
   "changelogItems": [
-    "新增自定义主角人设三端打通、主角装备栏5套装换装与防唐突裸奔、自传立绘优先及一键停用官方图库、打开卡默认是否进Gal开关、赏金自选任务选人与连环过往记录",
-    "根治开卡2G内存死循环、CG失败框闪烁、小手机正文无限月读、渗透网友转现实双号及任务选装死锁"
+    "V33.0"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -62,17 +61,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.d7b2883f.bundle.js",
-      "sha256": "d7b2883f6a512e92df7e736d37de34d2bd1e4df3a4d0a32feb2a03a4cc5b4e3f",
-      "bytes": 523121,
+      "file": "bundles/boot.18b0b0ab.bundle.js",
+      "sha256": "18b0b0abd52570f9c195717d9f67f6c4b51abec8025fc517cb162d10944ce0c1",
+      "bytes": 526649,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.d74d934d.bundle.js",
-      "sha256": "d74d934de59fe7a2d595dea3b8d6cf19d0c018edb38bf42eab3916173e1c04c2",
-      "bytes": 4060786,
+      "file": "bundles/phone-ui.6d1c7575.bundle.js",
+      "sha256": "6d1c757502f4b9ad2eeb4e883a60899cf921614bc6f96a351e30b85afb3c3bac",
+      "bytes": 4090686,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -94,9 +93,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.21afbfba.bundle.js",
-      "sha256": "21afbfbae811aa2b71e8fa90d851fc2a6a5684c7b2f99dac226eb6068687769f",
-      "bytes": 7881984,
+      "file": "bundles/panel-core.e0454881.bundle.js",
+      "sha256": "e0454881e255a737c94d31072096190654bbc3c6a82c00bb3de20063411598f7",
+      "bytes": 7886544,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -129,16 +128,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.acee9ea9.json",
-      "sha256": "acee9ea977159c351c20c414e6da638ef32955864dc124861648366f1450b332",
+      "file": "bundles/worldbook.2b183e96.json",
+      "sha256": "2b183e96da839047238d1c7e6d0781f964baa5f9674bacf9bc482e53d322914f",
       "bytes": 2209365,
       "entryCount": 182
     },
     "cardShell": {
-      "file": "bundles/card-shell.a59ac174.json",
-      "sha256": "a59ac174c0710e8eb9ae1113ec5e9f26c615d4448ded8205347dbf14339ae6a8",
-      "bytes": 245877,
-      "version": "32.9",
+      "file": "bundles/card-shell.9fdc15f4.json",
+      "sha256": "9fdc15f4ead1a4ce9b6ea11c3f71f10d68af3d6e66bd47e37a7aea3616748c39",
+      "bytes": 246245,
+      "version": "33.0",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -153,5 +152,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "vxo2yPxsQf9RO1GEhPe3hrrnXVrQx7fh6w3GlEJ2WbmB2oqZFCGGScePZXn5W2DeZEojPDbJ8X/JbDP6zywOdA=="
+  "sig": "AtpUZu3dZJU+dPMOlblcAu94/Lbfvvaa8DLwY0JTJOB5jaEYtHDmXcRB+PJ/TXDlLH8BD7jIN5jia8qKEgTItQ=="
 }
