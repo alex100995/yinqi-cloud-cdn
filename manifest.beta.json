@@ -2,17 +2,15 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "32.8",
-  "buildId": "32.8-1384931021",
-  "generatedAt": "2026-12-03T02:11:15.023Z",
+  "version": "32.9",
+  "buildId": "32.9-2d72a4001c",
+  "generatedAt": "2026-12-04T04:26:36.299Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "375套非默认换装与半脱/全裸立绘四源解锁；男医生硬性别防火墙根治通用角色错配；CG插图废除跨段克隆并融合老版高张力提示词、原句anchor落段与身体NSFW DNA；修复关闭Gal后生图自动重弹、跨角色卡gal-char污染、旧镜像版本倒挂误报、未启用生图底栏框及向导切MVU假绿",
+  "changelogSummary": "新增自定义主角人设三端打通、主角装备栏5套装换装与防唐突裸奔、自传立绘优先及一键停用官方图库、打开卡默认是否进Gal开关、赏金自选任务选人与连环过往记录；根治开卡2G内存死循环、CG失败框闪烁、小手机正文无限月读、渗透网友转现实双号及任务选装死锁",
   "changelogItems": [
-    "375套非默认换装与半脱/全裸立绘四源解锁",
-    "男医生硬性别防火墙根治通用角色错配",
-    "CG插图废除跨段克隆并融合老版高张力提示词、原句anchor落段与身体NSFW DNA",
-    "修复关闭Gal后生图自动重弹、跨角色卡gal-char污染、旧镜像版本倒挂误报、未启用生图底栏框及向导切MVU假绿"
+    "新增自定义主角人设三端打通、主角装备栏5套装换装与防唐突裸奔、自传立绘优先及一键停用官方图库、打开卡默认是否进Gal开关、赏金自选任务选人与连环过往记录",
+    "根治开卡2G内存死循环、CG失败框闪烁、小手机正文无限月读、渗透网友转现实双号及任务选装死锁"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -64,17 +62,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.b959d20a.bundle.js",
-      "sha256": "b959d20a626ca3af5537fb98690cecb4cb27214cf659d962fe16773bc95f415e",
-      "bytes": 511635,
+      "file": "bundles/boot.d7b2883f.bundle.js",
+      "sha256": "d7b2883f6a512e92df7e736d37de34d2bd1e4df3a4d0a32feb2a03a4cc5b4e3f",
+      "bytes": 523121,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.4da19964.bundle.js",
-      "sha256": "4da199647825e2a5ceb344a3642e1a5f7e864f9b8505ec85d8d3a06b5584af77",
-      "bytes": 3989629,
+      "file": "bundles/phone-ui.d74d934d.bundle.js",
+      "sha256": "d74d934de59fe7a2d595dea3b8d6cf19d0c018edb38bf42eab3916173e1c04c2",
+      "bytes": 4060786,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -96,25 +94,25 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.86d7cf36.bundle.js",
-      "sha256": "86d7cf364e1d23cba7db0d2105e7009bef62fc95e7f3eea3bdb987d19bb92986",
-      "bytes": 7758160,
+      "file": "bundles/panel-core.21afbfba.bundle.js",
+      "sha256": "21afbfbae811aa2b71e8fa90d851fc2a6a5684c7b2f99dac226eb6068687769f",
+      "bytes": 7881984,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.84d122f9.bundle.js",
-      "sha256": "84d122f98017cee2fb989765997925aa4342058b4f14bf89c20f4638dc4949ec",
-      "bytes": 224692,
+      "file": "bundles/dialogue-v71.5f6d7dea.bundle.js",
+      "sha256": "5f6d7dea22714c8657c1d5fa53cef38d64c6cdb03be21b6745ff2118e2ec7338",
+      "bytes": 227952,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.1455135e.bundle.js",
-      "sha256": "1455135ee5da66173769ec723186e81f94d6bbeb9f059fe27bb589bb76463c11",
-      "bytes": 147220,
+      "file": "bundles/bubble-lite.8d10be65.bundle.js",
+      "sha256": "8d10be6511cacdaa22311698423caf62998bbb8830c9a241b73ffe1f4a9f572f",
+      "bytes": 165274,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -131,16 +129,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.ce53b3e3.json",
-      "sha256": "ce53b3e3571b1fb92f20be30e979d953c3a254f50ad8a4a699555b64457b2de0",
-      "bytes": 2193954,
+      "file": "bundles/worldbook.acee9ea9.json",
+      "sha256": "acee9ea977159c351c20c414e6da638ef32955864dc124861648366f1450b332",
+      "bytes": 2209365,
       "entryCount": 182
     },
     "cardShell": {
-      "file": "bundles/card-shell.4a227e82.json",
-      "sha256": "4a227e823e3f4b0684acae2b619efeae770950733afab2531004608bc32560ca",
-      "bytes": 246470,
-      "version": "32.8",
+      "file": "bundles/card-shell.a59ac174.json",
+      "sha256": "a59ac174c0710e8eb9ae1113ec5e9f26c615d4448ded8205347dbf14339ae6a8",
+      "bytes": 245877,
+      "version": "32.9",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -155,5 +153,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "w53f/mYw8o4IC3E88rSyM/68PHT/9EIEKyYe+ZzkoUB9mJo2AuD+HiRAQL/ivwx8N337fZmA9dAwMTO1OZF4ig=="
+  "sig": "20/gLxCnDJ6Rz0QA5LEMQQ5/VET/V+NwB0F92bV8wEIL5wCfyA1kUGRPajqCP2Q2cxz/NMoaK4fCA75D2jSy/g=="
 }
