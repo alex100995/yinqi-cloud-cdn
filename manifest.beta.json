@@ -2,14 +2,14 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "33.0",
-  "buildId": "33.0-0b57f06189",
-  "generatedAt": "2026-12-04T09:58:00.195Z",
+  "version": "33.1",
+  "buildId": "33.1-75ddbaaca4",
+  "generatedAt": "2026-12-04T12:57:49.952Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V33.0",
+  "changelogSummary": "V33.1",
   "changelogItems": [
-    "V33.0"
+    "V33.1"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -69,9 +69,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.6d1c7575.bundle.js",
-      "sha256": "6d1c757502f4b9ad2eeb4e883a60899cf921614bc6f96a351e30b85afb3c3bac",
-      "bytes": 4090686,
+      "file": "bundles/phone-ui.3d7ec215.bundle.js",
+      "sha256": "3d7ec215125f20225082d3d39e6e12b949eaffadc9972b617401d97053b554f8",
+      "bytes": 4095089,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -93,9 +93,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.e0454881.bundle.js",
-      "sha256": "e0454881e255a737c94d31072096190654bbc3c6a82c00bb3de20063411598f7",
-      "bytes": 7886544,
+      "file": "bundles/panel-core.2d6d248e.bundle.js",
+      "sha256": "2d6d248e95239f83de05b06f121ef267c7ccb34e0d0827495eb563453e6228b2",
+      "bytes": 7903473,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -128,16 +128,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.2b183e96.json",
-      "sha256": "2b183e96da839047238d1c7e6d0781f964baa5f9674bacf9bc482e53d322914f",
+      "file": "bundles/worldbook.22c33414.json",
+      "sha256": "22c33414725210a4f10a5df664e0c364c4236d98fed49cd4ccf7307f729cb933",
       "bytes": 2209365,
       "entryCount": 182
     },
     "cardShell": {
-      "file": "bundles/card-shell.9fdc15f4.json",
-      "sha256": "9fdc15f4ead1a4ce9b6ea11c3f71f10d68af3d6e66bd47e37a7aea3616748c39",
-      "bytes": 246245,
-      "version": "33.0",
+      "file": "bundles/card-shell.b6f215aa.json",
+      "sha256": "b6f215aa19222601dbab9585ae6dcebd3eaaec48ef2eff0630fc0a8482740c14",
+      "bytes": 246011,
+      "version": "33.1",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -152,5 +152,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "Mp4B9uwrGXn4kgCen38IfBVNAlyULq136xxbgoUtHJennOqy0MfZyV4Jz6kOBzxm77X033DxZSmE/B4BQ92spA=="
+  "sig": "UuILh3v9nagPE7xDfd1/iWFqs/9HtCCrO6xjrxViXSibrOnntm+kTDAcFzY0rbvgExoUmzhKQw9d5lry8RlxXQ=="
 }
