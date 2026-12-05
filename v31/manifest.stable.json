@@ -2,14 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "33.1",
-  "buildId": "33.1-75ddbaaca4",
-  "generatedAt": "2026-12-04T12:57:49.952Z",
+  "version": "33.3",
+  "buildId": "33.3-2b8b248cbc",
+  "generatedAt": "2026-12-05T19:22:34.044Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V33.1",
+  "changelogSummary": "V33.3 全角色纯中文深度人设与精细分档、后宫友好动态好感、任务引擎与1249种子重构、立绘选择器与任务微章UI升级（含V33.2气泡CG折叠与R2图库优化）",
   "changelogItems": [
-    "V33.1"
+    "全角色纯中文人设与精细分档：林知意及6女配升级8档好感x10档堕落、5男配升级7档欲望，隔离未触发NTR误注入并新增跨端角色补充设定",
+    "后宫友好动态好感度：林知意支持开局动态好感与默许后宫姿态，解除多处硬锁100并校准全角色属性规则",
+    "任务引擎根修与1249种子重构：修复末日后暗派截断/道具校验/MM轨道死锁等7项缺陷，松绑X级连环开放延续并清除预设生理反应",
+    "角色面板UI精修：立绘移至底部极简工具栏、换立绘升级图鉴与自生成立绘选择器弹窗、女角色6阶任务履历微章、主角换装防裁切",
+    "合入V33.2全量优化：气泡模式CG默认折叠与三端同步、官方R2 CG免付费独立触发、据点快照防丢与立绘窄壳细孔抠图"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -52,26 +56,26 @@
       "baseSeedFallback": true
     },
     "value-guard": {
-      "file": "bundles/value-guard.ef62e4b1.bundle.js",
-      "sha256": "ef62e4b18e51e62514f88dd21e331351df43d31bdf2401f19f11466558685ef8",
-      "bytes": 96834,
+      "file": "bundles/value-guard.f8a8361e.bundle.js",
+      "sha256": "f8a8361e01ddc19ca487074441c534b6d0f24a992f031641a898146c0f798883",
+      "bytes": 103211,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.18b0b0ab.bundle.js",
-      "sha256": "18b0b0abd52570f9c195717d9f67f6c4b51abec8025fc517cb162d10944ce0c1",
-      "bytes": 526649,
+      "file": "bundles/boot.7e498419.bundle.js",
+      "sha256": "7e4984193c0d63ecb8dc2637451d1769ee0e8cde262864b0cfbfdf7beb13c482",
+      "bytes": 535518,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.3d7ec215.bundle.js",
-      "sha256": "3d7ec215125f20225082d3d39e6e12b949eaffadc9972b617401d97053b554f8",
-      "bytes": 4095089,
+      "file": "bundles/phone-ui.6ea89f4d.bundle.js",
+      "sha256": "6ea89f4dcecf40b25d084dd5945e203509acb7f27da175645034569e85378f65",
+      "bytes": 4181867,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -93,17 +97,17 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.2d6d248e.bundle.js",
-      "sha256": "2d6d248e95239f83de05b06f121ef267c7ccb34e0d0827495eb563453e6228b2",
-      "bytes": 7903473,
+      "file": "bundles/panel-core.504a85ec.bundle.js",
+      "sha256": "504a85eca062a2691cd640c01933318a0befce89a4d3477595ae843a718da110",
+      "bytes": 7989220,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.5f6d7dea.bundle.js",
-      "sha256": "5f6d7dea22714c8657c1d5fa53cef38d64c6cdb03be21b6745ff2118e2ec7338",
-      "bytes": 227952,
+      "file": "bundles/dialogue-v71.f4a6d2cb.bundle.js",
+      "sha256": "f4a6d2cb80de30c1c8ef29404ff34b656b2dc89383a661a123bccb9070e8a318",
+      "bytes": 227961,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -128,16 +132,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.22c33414.json",
-      "sha256": "22c33414725210a4f10a5df664e0c364c4236d98fed49cd4ccf7307f729cb933",
-      "bytes": 2209365,
+      "file": "bundles/worldbook.1d612d96.json",
+      "sha256": "1d612d9663feed9320779c4d48fc24a2f4cb1f497a4b787dc045ba436048cf0e",
+      "bytes": 2463431,
       "entryCount": 182
     },
     "cardShell": {
-      "file": "bundles/card-shell.b6f215aa.json",
-      "sha256": "b6f215aa19222601dbab9585ae6dcebd3eaaec48ef2eff0630fc0a8482740c14",
-      "bytes": 246011,
-      "version": "33.1",
+      "file": "bundles/card-shell.73a37870.json",
+      "sha256": "73a378704d97ad224193f20d5ff1a3ff0c321fa52fe01ad5a5b26d86cd0a28c5",
+      "bytes": 253901,
+      "version": "33.3",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -152,5 +156,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "uUIu+VekVYVzkG+DEJr/ZTXYQqg1oyIXIduKlzInOpogd6MEl8JFoTR0aPOBdZtYs1Og9ytIYrMvlrtoZ3v1mw=="
+  "sig": "hRDg+AkHHu0KdnFLMssbEh/S/5+cJeTdc2P2KbEvNLnAAFVF3jYSZyitnwO41FFxgR4dje66CzkWk/UWCRLK5Q=="
 }

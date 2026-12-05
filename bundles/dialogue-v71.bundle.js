@@ -11,7 +11,7 @@ const DB_NAME="BubbleDialogueAvatars";const DB_VERSION=6;const STORE_AVATARS="av
 
 [字段取值·标签锁死]（服装/动作只能从下列固定值选，严禁自造/翻译/改写，原样输出英文标签）
 服装（第4段）：outfit-casual 常服 | outfit-formal 正装 | outfit-sleep 睡衣 | outfit-lingerie 内衣(仅女) | outfit-naked 裸体 · 拿不准填 outfit-casual
-动作（第5段）：act-sfw 日常(默认) | act-oral 口交 | act-handjob 手淫 | act-paizuri 乳交 | act-footjob 足交 | act-vaginal 性交 · 非性爱一律 act-sfw；NSFW 动作仅女性有差分，男性自动 fallback act-sfw
+动作（第5段）：act-sfw 日常(默认) | act-oral 口交 | act-handjob 手淫 | act-paizuri 乳交 | act-footjob 足交 | act-vaginal 性交 · 非性爱一律 act-sfw；NSFW 动作仅女性有差分，男性自动回退日常差分 act-sfw
 
 示例（每条写满5段）：
 @bubble:城崎诺亚|喜悦|[咦？真的吗？]|outfit-casual|act-sfw
