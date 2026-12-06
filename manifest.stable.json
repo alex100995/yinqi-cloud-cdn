@@ -2,18 +2,14 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "33.3",
-  "buildId": "33.3-2b8b248cbc",
-  "generatedAt": "2026-12-05T19:22:34.044Z",
+  "version": "33.4",
+  "buildId": "33.4-fb1b84338c",
+  "generatedAt": "2026-12-06T17:59:36.191Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V33.3 全角色纯中文深度人设与精细分档、后宫友好动态好感、任务引擎与1249种子重构、立绘选择器与任务微章UI升级（含V33.2气泡CG折叠与R2图库优化）",
+  "changelogSummary": "V33.4",
   "changelogItems": [
-    "全角色纯中文人设与精细分档：林知意及6女配升级8档好感x10档堕落、5男配升级7档欲望，隔离未触发NTR误注入并新增跨端角色补充设定",
-    "后宫友好动态好感度：林知意支持开局动态好感与默许后宫姿态，解除多处硬锁100并校准全角色属性规则",
-    "任务引擎根修与1249种子重构：修复末日后暗派截断/道具校验/MM轨道死锁等7项缺陷，松绑X级连环开放延续并清除预设生理反应",
-    "角色面板UI精修：立绘移至底部极简工具栏、换立绘升级图鉴与自生成立绘选择器弹窗、女角色6阶任务履历微章、主角换装防裁切",
-    "合入V33.2全量优化：气泡模式CG默认折叠与三端同步、官方R2 CG免付费独立触发、据点快照防丢与立绘窄壳细孔抠图"
+    "V33.4"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -47,43 +43,43 @@
       "requiresPreinstalledMvu": false
     },
     "schema-design": {
-      "file": "bundles/schema-design.932baa39.bundle.js",
-      "sha256": "932baa39bfce4fdd64cfe2026d5e81b7e1891b459371dd19015ec815ace0203c",
-      "bytes": 50472,
+      "file": "bundles/schema-design.d3f440eb.bundle.js",
+      "sha256": "d3f440ebdfcf52ab3b5ad196a747247898e57fe5e4b4e616f9048496c635b895",
+      "bytes": 52078,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "value-guard": {
-      "file": "bundles/value-guard.f8a8361e.bundle.js",
-      "sha256": "f8a8361e01ddc19ca487074441c534b6d0f24a992f031641a898146c0f798883",
-      "bytes": 103211,
+      "file": "bundles/value-guard.330cf569.bundle.js",
+      "sha256": "330cf5695c257b69d7f4e56a8f6a46bde19efd5bf37be3f0351ae2ccb73522f5",
+      "bytes": 129380,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.7e498419.bundle.js",
-      "sha256": "7e4984193c0d63ecb8dc2637451d1769ee0e8cde262864b0cfbfdf7beb13c482",
-      "bytes": 535518,
+      "file": "bundles/boot.832759ad.bundle.js",
+      "sha256": "832759add93b8d914cb6d56d64434f2ec474a377d481d5ef5c841c77516d1f3c",
+      "bytes": 548812,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.6ea89f4d.bundle.js",
-      "sha256": "6ea89f4dcecf40b25d084dd5945e203509acb7f27da175645034569e85378f65",
-      "bytes": 4181867,
+      "file": "bundles/phone-ui.5016e036.bundle.js",
+      "sha256": "5016e036c7c5a2b32f8b6acaacb71bf94a0f5e5610f669dbe96a5ec624ca2af0",
+      "bytes": 4360202,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "igs-upstream": {
-      "file": "bundles/igs-upstream.a38f81c9.bundle.js",
-      "sha256": "a38f81c9dd9f3f8e674f60e827b8d1877d89a424d7da34c4d77152d80289e406",
-      "bytes": 4694747,
+      "file": "bundles/igs-upstream.d7b7dc1c.bundle.js",
+      "sha256": "d7b7dc1c5b2a8c696f89dc9f63f94c430a8442ff6be57eed046660c7d937bda1",
+      "bytes": 4695687,
       "compatApi": 1,
       "critical": false,
       "lazy": true
@@ -97,25 +93,25 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.504a85ec.bundle.js",
-      "sha256": "504a85eca062a2691cd640c01933318a0befce89a4d3477595ae843a718da110",
-      "bytes": 7989220,
+      "file": "bundles/panel-core.ea61d966.bundle.js",
+      "sha256": "ea61d966f776b94c09bf414e9dc982dfa188667e78cc7ad0075d276a2c7b2c3f",
+      "bytes": 8201411,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.f4a6d2cb.bundle.js",
-      "sha256": "f4a6d2cb80de30c1c8ef29404ff34b656b2dc89383a661a123bccb9070e8a318",
-      "bytes": 227961,
+      "file": "bundles/dialogue-v71.8e3f4879.bundle.js",
+      "sha256": "8e3f4879d38dec3d1eddeb071a62ceb2173622b79e37b350384d10b294902f7d",
+      "bytes": 227970,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.8d10be65.bundle.js",
-      "sha256": "8d10be6511cacdaa22311698423caf62998bbb8830c9a241b73ffe1f4a9f572f",
-      "bytes": 165274,
+      "file": "bundles/bubble-lite.bd8a3c06.bundle.js",
+      "sha256": "bd8a3c06fac525ca08107dc1cc7346b4b955ab4cff8e1b7939d2e3308ba62e64",
+      "bytes": 166629,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -132,16 +128,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.1d612d96.json",
-      "sha256": "1d612d9663feed9320779c4d48fc24a2f4cb1f497a4b787dc045ba436048cf0e",
-      "bytes": 2463431,
-      "entryCount": 182
+      "file": "bundles/worldbook.d218a02d.json",
+      "sha256": "d218a02dd662765d23cff59113e508caa0c35106148075508cf343e95437a2da",
+      "bytes": 2664467,
+      "entryCount": 184
     },
     "cardShell": {
-      "file": "bundles/card-shell.73a37870.json",
-      "sha256": "73a378704d97ad224193f20d5ff1a3ff0c321fa52fe01ad5a5b26d86cd0a28c5",
-      "bytes": 253901,
-      "version": "33.3",
+      "file": "bundles/card-shell.8ab25a2d.json",
+      "sha256": "8ab25a2d0cdefd408788ee221993f80e1cad12f9ec166130588cc013a5237e78",
+      "bytes": 282045,
+      "version": "33.4",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -156,5 +152,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "hRDg+AkHHu0KdnFLMssbEh/S/5+cJeTdc2P2KbEvNLnAAFVF3jYSZyitnwO41FFxgR4dje66CzkWk/UWCRLK5Q=="
+  "sig": "K3/xerO3AuRgV8N0V/w/Tm5c8NCqbB664S8cr4RxTNcizqkUQzdq00ekI636AFzZoUndd1B/wQjxI2S5SIG9Qg=="
 }

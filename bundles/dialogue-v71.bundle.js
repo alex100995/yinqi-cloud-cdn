@@ -5,7 +5,7 @@ const DB_NAME="BubbleDialogueAvatars";const DB_VERSION=6;const STORE_AVATARS="av
 通用规则：
 - @bubble: 前缀固定不可改；字段用 | 分隔；必须独占整行（前后换行，不与旁白/image### 同行），行尾严禁任何 XML/HTML 尾巴（/>、>、</bubble>、<br> 等），动作字段结束后直接换行
 - 🔴 每个 @bubble 必须写满5段，严禁只写3段（缺服装/动作头像无法匹配只能显示基础头像）；日常场景默认 |outfit-casual|act-sfw，NSFW 场景按实际换标签让头像匹配剧情
-- 角色名每次写完整全名且前后一致（"城崎诺亚"不简写"诺亚"），对所有角色生效（含新NPC/任务对象/网友/系统声音）；只有名的写名，名字未知用 ？？？；路人用 男路人X/女路人X，怪物用 夜魔A 等同理
+- 角色名每次写完整全名且前后一致（"林知意"不简写"知意"），对所有角色生效（含新NPC/任务对象/网友/系统声音）；只有名的写名，名字未知用 ？？？；路人用 男路人X/女路人X，怪物用 夜魔A 等同理
 - 台词用 [ ] 包裹，内不能含 | [ ] 符号；内心活动对白写 [*想的内容*]（星号成对包裹）；旁白正常写不加标记
 - 正文直出 markdown，不要包 <now_plot>/<content>/<xmp> 等标签；image###prompt### 放旁白段之间任意位置，不写进 @bubble 行
 
@@ -14,8 +14,8 @@ const DB_NAME="BubbleDialogueAvatars";const DB_VERSION=6;const STORE_AVATARS="av
 动作（第5段）：act-sfw 日常(默认) | act-oral 口交 | act-handjob 手淫 | act-paizuri 乳交 | act-footjob 足交 | act-vaginal 性交 · 非性爱一律 act-sfw；NSFW 动作仅女性有差分，男性自动回退日常差分 act-sfw
 
 示例（每条写满5段）：
-@bubble:城崎诺亚|喜悦|[咦？真的吗？]|outfit-casual|act-sfw
-@bubble:城崎诺亚|紧张|[*我真的能做好吗？*]|outfit-casual|act-sfw
+@bubble:林知意|喜悦|[真的吗？太好了！]|outfit-casual|act-sfw
+@bubble:宋以薇|紧张|[*这事可千万别被知意看出来…*]|outfit-casual|act-sfw
 @bubble:林知意|爱恋|[嗯...再深一点...]|outfit-naked|act-vaginal`;const DEFAULT_MOOD_PROMPT_TEMPLATE=`[情绪词约束·标签锁死]
 情绪字段（@bubble 第 2 段）只能从下面 8 大情绪分类中选 1 个（同义词归同类差分头像）：
 {{mood_groups}}
@@ -214,7 +214,7 @@ const DB_NAME="BubbleDialogueAvatars";const DB_VERSION=6;const STORE_AVATARS="av
           <img id="bam-preview-img" style="width:44px; height:44px; border-radius:50%; object-fit:cover; border:2px solid rgba(255,255,255,0.1);" />
           <div style="flex:1;">
             <div style="color:#ccc; font-size:12px; margin-bottom:4px;">设置角色名（AI 输出时使用的全名）</div>
-            <input id="bam-alias-input" type="text" placeholder="例如: 城崎诺亚" style="width:100%; background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.1); border-radius:6px; padding:6px 10px; color:#e0e0e0; font-size:14px; outline:none; box-sizing:border-box;" />
+            <input id="bam-alias-input" type="text" placeholder="例如: 林知意" style="width:100%; background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.1); border-radius:6px; padding:6px 10px; color:#e0e0e0; font-size:14px; outline:none; box-sizing:border-box;" />
           </div>
         </div>
         <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
