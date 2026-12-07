@@ -2,14 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "33.4",
-  "buildId": "33.4-977f63f085",
-  "generatedAt": "2026-12-07T05:11:17.205Z",
+  "version": "34.0",
+  "buildId": "34.0-f3916f4ba7",
+  "generatedAt": "2026-12-07T20:41:09.635Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V33.4",
+  "changelogSummary": "新增跨末日大型长线剧情《净世往生会》，揭开慈航馆大劫预言与救世主秘闻；角色页与任务新增透露末日危机互动，支持暗线潜伏、护具周旋与武力破局；末日后江心洲据点新增双阶神权演变，并与小手机及叙事记忆深度联动；全面加固删楼回档防413、逆转针存活豁免、生图DNA剥离等三十余项体验",
   "changelogItems": [
-    "V33.4"
+    "新增跨末日大型长线剧情《净世往生会》，揭开慈航馆大劫预言与救世主秘闻",
+    "角色页与任务新增透露末日危机互动，支持暗线潜伏、护具周旋与武力破局",
+    "末日后江心洲据点新增双阶神权演变，并与小手机及叙事记忆深度联动",
+    "全面加固删楼回档防413、逆转针存活豁免、生图DNA剥离等三十余项体验"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -43,35 +46,35 @@
       "requiresPreinstalledMvu": false
     },
     "schema-design": {
-      "file": "bundles/schema-design.d3f440eb.bundle.js",
-      "sha256": "d3f440ebdfcf52ab3b5ad196a747247898e57fe5e4b4e616f9048496c635b895",
-      "bytes": 52078,
+      "file": "bundles/schema-design.9678919d.bundle.js",
+      "sha256": "9678919de72f460cdbdf27e432f2922a05f19a444448a083a5183287991bfacc",
+      "bytes": 54447,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "value-guard": {
-      "file": "bundles/value-guard.330cf569.bundle.js",
-      "sha256": "330cf5695c257b69d7f4e56a8f6a46bde19efd5bf37be3f0351ae2ccb73522f5",
-      "bytes": 129380,
+      "file": "bundles/value-guard.75a72094.bundle.js",
+      "sha256": "75a720947b5ace94fb02e85e703618bb4ec93743649ad60f2c48ff25f208fe34",
+      "bytes": 133760,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.832759ad.bundle.js",
-      "sha256": "832759add93b8d914cb6d56d64434f2ec474a377d481d5ef5c841c77516d1f3c",
-      "bytes": 548812,
+      "file": "bundles/boot.bd24bc82.bundle.js",
+      "sha256": "bd24bc8261d2ed76b32481374f7c152336b2f50a96ef3d7f96b26070804cf287",
+      "bytes": 551877,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.94372be1.bundle.js",
-      "sha256": "94372be19ff894218efb9c814bf79f0bd4a8b46ade4669fd8e1eef9664dc5514",
-      "bytes": 4378650,
+      "file": "bundles/phone-ui.58704284.bundle.js",
+      "sha256": "587042849fbb0cd7693fde3cb9fa53513c59e0d9cbcd5e34fc0fe6358ec23b9f",
+      "bytes": 4475279,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -93,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.ea61d966.bundle.js",
-      "sha256": "ea61d966f776b94c09bf414e9dc982dfa188667e78cc7ad0075d276a2c7b2c3f",
-      "bytes": 8201411,
+      "file": "bundles/panel-core.bca22f09.bundle.js",
+      "sha256": "bca22f0927de503c32df4508cfe4ecc2d619c01def92bb407dabfc03315d60bf",
+      "bytes": 8337494,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -128,16 +131,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.d218a02d.json",
-      "sha256": "d218a02dd662765d23cff59113e508caa0c35106148075508cf343e95437a2da",
-      "bytes": 2664467,
-      "entryCount": 184
+      "file": "bundles/worldbook.f2518233.json",
+      "sha256": "f25182332c74825ec8122599425a1c7e217f673ce691870d3ed67d872f8eece4",
+      "bytes": 2732199,
+      "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.cf74c0a3.json",
-      "sha256": "cf74c0a3e5f31a21f6d3cd2bd26846e5ecdb5d720ed06cf6dcd869bce9a35b03",
-      "bytes": 282045,
-      "version": "33.4",
+      "file": "bundles/card-shell.5f7e94c6.json",
+      "sha256": "5f7e94c66d3f4a40f7fd55287fa0140c34f856817146992195c22779f9a97bbd",
+      "bytes": 289477,
+      "version": "34.0",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -152,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "ZuArQ/Cg34ZrEOAetMsXdBZg2yx1aVBhl1kqv7lY+BW8S4pnxy1ZNpfjK4JGnCGzGr+d+I8KpHEZ9wuFBPIlKw=="
+  "sig": "Rnyr5hTH/lkRBmRCb3cYXUkPZ9BzJxVMcQsvSVW/l0Syf97Ar4Fsyu8UCLmEHxwZTerMKGVPYKhP4FMfw8ZX0Q=="
 }
