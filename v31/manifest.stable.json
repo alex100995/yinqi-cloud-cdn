@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "33.4",
-  "buildId": "33.4-fb1b84338c",
-  "generatedAt": "2026-12-06T17:59:36.191Z",
+  "buildId": "33.4-977f63f085",
+  "generatedAt": "2026-12-07T05:11:17.205Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "V33.4",
@@ -69,9 +69,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.5016e036.bundle.js",
-      "sha256": "5016e036c7c5a2b32f8b6acaacb71bf94a0f5e5610f669dbe96a5ec624ca2af0",
-      "bytes": 4360202,
+      "file": "bundles/phone-ui.94372be1.bundle.js",
+      "sha256": "94372be19ff894218efb9c814bf79f0bd4a8b46ade4669fd8e1eef9664dc5514",
+      "bytes": 4378650,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -134,8 +134,8 @@
       "entryCount": 184
     },
     "cardShell": {
-      "file": "bundles/card-shell.8ab25a2d.json",
-      "sha256": "8ab25a2d0cdefd408788ee221993f80e1cad12f9ec166130588cc013a5237e78",
+      "file": "bundles/card-shell.cf74c0a3.json",
+      "sha256": "cf74c0a3e5f31a21f6d3cd2bd26846e5ecdb5d720ed06cf6dcd869bce9a35b03",
       "bytes": 282045,
       "version": "33.4",
       "regexCount": 34
@@ -152,5 +152,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "K3/xerO3AuRgV8N0V/w/Tm5c8NCqbB664S8cr4RxTNcizqkUQzdq00ekI636AFzZoUndd1B/wQjxI2S5SIG9Qg=="
+  "sig": "ZuArQ/Cg34ZrEOAetMsXdBZg2yx1aVBhl1kqv7lY+BW8S4pnxy1ZNpfjK4JGnCGzGr+d+I8KpHEZ9wuFBPIlKw=="
 }
