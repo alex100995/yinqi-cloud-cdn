@@ -3,16 +3,17 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "34.4",
-  "buildId": "34.4-2d8f2f3887",
-  "generatedAt": "2026-12-24T09:18:03.359Z",
+  "buildId": "34.4-141470cbd5",
+  "generatedAt": "2026-12-24T09:46:55.113Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复PC全屏下聊天正文只占左半屏的问题，恢复完整宽屏显示；新增单图生成超时上限设置，本地ComfyUI/SD自动放宽至300秒不超时；修复TT酒馆下内置API与文生图直连误走子框架导致跨域或超时的问题；优化TT酒馆生图测通报错提示与第三方折叠卡片兼容，避免误导改配置",
+  "changelogSummary": "修复PC全屏下聊天正文只占左半屏的问题，恢复完整宽屏显示；新增单图生成超时上限设置，本地ComfyUI/SD自动放宽至300秒不超时；修复TT酒馆下内置API与文生图直连误走子框架导致跨域或超时的问题；优化TT酒馆生图测通报错提示与第三方折叠卡片兼容，避免误导改配置；修复手机端已是最新版仍误显热更横条，并移除展开后顶栏多余收起键",
   "changelogItems": [
     "修复PC全屏下聊天正文只占左半屏的问题，恢复完整宽屏显示",
     "新增单图生成超时上限设置，本地ComfyUI/SD自动放宽至300秒不超时",
     "修复TT酒馆下内置API与文生图直连误走子框架导致跨域或超时的问题",
-    "优化TT酒馆生图测通报错提示与第三方折叠卡片兼容，避免误导改配置"
+    "优化TT酒馆生图测通报错提示与第三方折叠卡片兼容，避免误导改配置",
+    "修复手机端已是最新版仍误显热更横条，并移除展开后顶栏多余收起键"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -96,9 +97,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.b09a5611.bundle.js",
-      "sha256": "b09a5611e177825de2b9ce34d4ab8a9d8c1d42c415932d5116c38ee043677523",
-      "bytes": 8547552,
+      "file": "bundles/panel-core.a44536b5.bundle.js",
+      "sha256": "a44536b5d03b13dd910a26ce843fdfc72f485ddd1f091f2e8783bc8cc772ac67",
+      "bytes": 8545534,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -137,9 +138,9 @@
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.5348f407.json",
-      "sha256": "5348f407acca2dfcf89f8fa958976ecec61672a92d7cb388eed7cf6cac741614",
-      "bytes": 301372,
+      "file": "bundles/card-shell.bf47a61f.json",
+      "sha256": "bf47a61f783a28726b8c369f863d5d172821f2be1fb35044ec6316ab24bb291b",
+      "bytes": 301107,
       "version": "34.4",
       "regexCount": 34
     },
@@ -155,5 +156,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "1meu+RunUqwilC4pmxd2G1cq9Hok9bCZ5bEG2+MW0TeOiESFG3QQn1R1sVzYtTh22ZsDP0r05pnvmuZb8VKWfQ=="
+  "sig": "L+4jEmXDu9abdD7NLghIgz1+3UWs3MkvxsoSNWnMTvrelT2IJETpi67XZNFEwTFp/J3yI372j2jS34kp4Q0kfg=="
 }
