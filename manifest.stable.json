@@ -2,18 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "34.3",
-  "buildId": "34.3-62b3e35443",
-  "generatedAt": "2026-12-24T04:34:07.774Z",
+  "version": "34.4",
+  "buildId": "34.4-2d8f2f3887",
+  "generatedAt": "2026-12-24T09:18:03.359Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "V34.3 曜石琉璃全方位 UI 重做、女主新头像、内置官图三选一总控与悬浮条精修",
+  "changelogSummary": "修复PC全屏下聊天正文只占左半屏的问题，恢复完整宽屏显示；新增单图生成超时上限设置，本地ComfyUI/SD自动放宽至300秒不超时；修复TT酒馆下内置API与文生图直连误走子框架导致跨域或超时的问题；优化TT酒馆生图测通报错提示与第三方折叠卡片兼容，避免误导改配置",
   "changelogItems": [
-    "系统面板、小手机与全部9款内置应用全面升级曜石琉璃现代界面，手机电脑排版更清爽",
-    "重制女主林知意统一画风高清头像，气泡对话恢复按角色情绪与服装动态切换立绘",
-    "合并内置官图开关为首屏清晰三选一（全用官图/仅剧情CG现画/全由AI现画），三端同步",
-    "精修顶部悬浮状态条并移除冗余三角箭头，手机端首行核心指标与地点展示更宽敞",
-    "修复弹窗层次、暗网界面、开关重影、下拉框折行及多处实机边界问题，全面提升稳定度"
+    "修复PC全屏下聊天正文只占左半屏的问题，恢复完整宽屏显示",
+    "新增单图生成超时上限设置，本地ComfyUI/SD自动放宽至300秒不超时",
+    "修复TT酒馆下内置API与文生图直连误走子框架导致跨域或超时的问题",
+    "优化TT酒馆生图测通报错提示与第三方折叠卡片兼容，避免误导改配置"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -73,9 +72,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.f0ca87eb.bundle.js",
-      "sha256": "f0ca87eb1ee24916a790803389fa1b685f866e17a412517414e14849891fbb0b",
-      "bytes": 4730926,
+      "file": "bundles/phone-ui.fc27ae8e.bundle.js",
+      "sha256": "fc27ae8e46d6510f058038875b9174f70cb2f20a258144dbaf6d1aa7c76c3ff9",
+      "bytes": 4742476,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -97,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.deed2282.bundle.js",
-      "sha256": "deed2282ad9c66e5c668773d95ec3c2de4dfa21ad8476e4909ba63c1971dd8ce",
-      "bytes": 8544353,
+      "file": "bundles/panel-core.b09a5611.bundle.js",
+      "sha256": "b09a5611e177825de2b9ce34d4ab8a9d8c1d42c415932d5116c38ee043677523",
+      "bytes": 8547552,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -132,16 +131,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.85acbcd8.json",
-      "sha256": "85acbcd807cce564a8f8739d52e75ea173cb5dc191dd1b0844d3ec8eb5d80feb",
+      "file": "bundles/worldbook.6a8fdf43.json",
+      "sha256": "6a8fdf43b0095f5d780132d733a998d3af9d526f5f32aa4c5fe7155afc13086f",
       "bytes": 2739669,
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.a5086f8e.json",
-      "sha256": "a5086f8e8b40d19a974447ce4e4870759fff141356062c05c9839b3c60b6fa62",
-      "bytes": 301680,
-      "version": "34.3",
+      "file": "bundles/card-shell.5348f407.json",
+      "sha256": "5348f407acca2dfcf89f8fa958976ecec61672a92d7cb388eed7cf6cac741614",
+      "bytes": 301372,
+      "version": "34.4",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -156,5 +155,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "Sh8ETYuyeYOaEO+urud4cSxjwsRmkoBuPUZ+YWGx6Y4H8pdWCeZXUJZq+wU0sI+rtjYg0Mktse3rClJq+sVUmQ=="
+  "sig": "nw6Lgluolo9xJ2I+cx19bkfmrx5XzT2oTXFFhpBb1Rb5dl/JRCaLgTO8shztaDcX2gawNyRoPV6w9VFn+h64sg=="
 }
