@@ -2,19 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "34.2",
-  "buildId": "34.2-7fffb7f89c",
-  "generatedAt": "2026-12-23T16:29:03.449Z",
+  "version": "34.3",
+  "buildId": "34.3-62b3e35443",
+  "generatedAt": "2026-12-24T04:34:07.774Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "官方云图库扩容至 7,290 张，新增三百余张高清剧情插图与立绘；统一剧情自动插图设置，合并过场与亲密规则，面板与小手机实时同步；新增六档插图画幅与智能自适应选图，免费档自动锁定免耗点数规格；修复手动生成头像可能顶掉官方立绘，以及换立绘弹窗偶现空白卡的问题；修复气泡插图偶发漏显、换行漏标，以及长对话中图片内存占用过高的问题；修复手机端酒馆记忆中转与接口报错楼误触发问题，优化运行诊断与多轮稳定性",
+  "changelogSummary": "V34.3 曜石琉璃全方位 UI 重做、女主新头像、内置官图三选一总控与悬浮条精修",
   "changelogItems": [
-    "官方云图库扩容至 7,290 张，新增三百余张高清剧情插图与立绘",
-    "统一剧情自动插图设置，合并过场与亲密规则，面板与小手机实时同步",
-    "新增六档插图画幅与智能自适应选图，免费档自动锁定免耗点数规格",
-    "修复手动生成头像可能顶掉官方立绘，以及换立绘弹窗偶现空白卡的问题",
-    "修复气泡插图偶发漏显、换行漏标，以及长对话中图片内存占用过高的问题",
-    "修复手机端酒馆记忆中转与接口报错楼误触发问题，优化运行诊断与多轮稳定性"
+    "系统面板、小手机与全部9款内置应用全面升级曜石琉璃现代界面，手机电脑排版更清爽",
+    "重制女主林知意统一画风高清头像，气泡对话恢复按角色情绪与服装动态切换立绘",
+    "合并内置官图开关为首屏清晰三选一（全用官图/仅剧情CG现画/全由AI现画），三端同步",
+    "精修顶部悬浮状态条并移除冗余三角箭头，手机端首行核心指标与地点展示更宽敞",
+    "修复弹窗层次、暗网界面、开关重影、下拉框折行及多处实机边界问题，全面提升稳定度"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -57,9 +56,9 @@
       "baseSeedFallback": true
     },
     "value-guard": {
-      "file": "bundles/value-guard.bf6114ab.bundle.js",
-      "sha256": "bf6114ab1d8debdbebd8057fbb17687ef6fd275ba39f4727d730e67584f48eca",
-      "bytes": 140149,
+      "file": "bundles/value-guard.24bd8522.bundle.js",
+      "sha256": "24bd8522c4661958c45d55028a5d5f1aa54f8cd21de22047be99413bf954770b",
+      "bytes": 142400,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
@@ -74,9 +73,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.06f2a663.bundle.js",
-      "sha256": "06f2a663dacb8df4d3cec800ab07f41ec8d2f9d5f6c713adc68d207bc1166a9b",
-      "bytes": 4537442,
+      "file": "bundles/phone-ui.f0ca87eb.bundle.js",
+      "sha256": "f0ca87eb1ee24916a790803389fa1b685f866e17a412517414e14849891fbb0b",
+      "bytes": 4730926,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -98,9 +97,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.d96e6089.bundle.js",
-      "sha256": "d96e60898313efddb5b0bd2a3a0d5e8ca082662eefe2add9477ac30dbfe6f076",
-      "bytes": 8438827,
+      "file": "bundles/panel-core.deed2282.bundle.js",
+      "sha256": "deed2282ad9c66e5c668773d95ec3c2de4dfa21ad8476e4909ba63c1971dd8ce",
+      "bytes": 8544353,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -114,9 +113,9 @@
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.ca13214d.bundle.js",
-      "sha256": "ca13214d6c82d143a9f581eb255c4f4f3ee296521963355dfafa43efc603ce78",
-      "bytes": 168863,
+      "file": "bundles/bubble-lite.b4b9d763.bundle.js",
+      "sha256": "b4b9d763ceb84efca9ebdd89fd451becfd42c61991e5401791762d381d805a1f",
+      "bytes": 175282,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -133,16 +132,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.36f5861f.json",
-      "sha256": "36f5861f88306550d6432664e3ec569343207c0126db98fe4567a6712512bf9e",
+      "file": "bundles/worldbook.85acbcd8.json",
+      "sha256": "85acbcd807cce564a8f8739d52e75ea173cb5dc191dd1b0844d3ec8eb5d80feb",
       "bytes": 2739669,
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.0b230b72.json",
-      "sha256": "0b230b72335e8785c7eaef61d8a608fb0da3044c4abbf88b96016cd3fb0d8138",
-      "bytes": 299696,
-      "version": "34.2",
+      "file": "bundles/card-shell.a5086f8e.json",
+      "sha256": "a5086f8e8b40d19a974447ce4e4870759fff141356062c05c9839b3c60b6fa62",
+      "bytes": 301680,
+      "version": "34.3",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -152,10 +151,10 @@
       "nsfwMirrors": [
         "https://nsfw.66008822.xyz"
       ],
-      "catalogFile": "v2/catalog/runtime_catalog.9f3b2e93.json",
-      "catalogSha256": "9f3b2e9359482539a28797ed022fb56f93236e3d7611c6dff94618c8eddecb4f",
+      "catalogFile": "v2/catalog/runtime_catalog.e94e15fa.json",
+      "catalogSha256": "e94e15faa7982ea1e82d94baca281e52219e8cd79b1a119ee94cc85fec4666e4",
       "assetCount": 7290
     }
   },
-  "sig": "8dP4F1BPdYnBJSd9rC8OHzH+6iQBfHov561o3AWRfMJT3wNmB6tL//o3gwOfKAvY6rzzJMrPhyyYuWB4nEpaJw=="
+  "sig": "Sh8ETYuyeYOaEO+urud4cSxjwsRmkoBuPUZ+YWGx6Y4H8pdWCeZXUJZq+wU0sI+rtjYg0Mktse3rClJq+sVUmQ=="
 }
