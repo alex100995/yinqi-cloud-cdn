@@ -2,17 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "34.7",
-  "buildId": "34.7-f15b1115f1",
-  "generatedAt": "2026-12-25T05:42:13.673Z",
+  "version": "34.8",
+  "buildId": "34.8-bb006d480c",
+  "generatedAt": "2026-12-25T15:48:53.387Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复连环任务错把常驻男角记成随机假名的问题；修复任务总结偶发把服饰地标当成人名写进记录；任务评价优先沿用剧情原名，不再凭空补随机假名；补齐暗派与多人连环任务的NPC姓名记录与撤回",
+  "changelogSummary": "默认改为气泡对话模式，可在系统设置随时切回 Gal 演出模式；正文插图生成中新增停止与重新生成按钮，删楼或重摇会自动中止；自动生图新增长度下限与防截断检查，避免短回复或断文误出图；优化小手机聊天排版与特别关心特效，修复时间日期不随剧情同步；修复女主穿外衣惊讶表情误出 H 图，并美化给角色展示任务的气泡",
   "changelogItems": [
-    "修复连环任务错把常驻男角记成随机假名的问题",
-    "修复任务总结偶发把服饰地标当成人名写进记录",
-    "任务评价优先沿用剧情原名，不再凭空补随机假名",
-    "补齐暗派与多人连环任务的NPC姓名记录与撤回"
+    "默认改为气泡对话模式，可在系统设置随时切回 Gal 演出模式",
+    "正文插图生成中新增停止与重新生成按钮，删楼或重摇会自动中止",
+    "自动生图新增长度下限与防截断检查，避免短回复或断文误出图",
+    "优化小手机聊天排版与特别关心特效，修复时间日期不随剧情同步",
+    "修复女主穿外衣惊讶表情误出 H 图，并美化给角色展示任务的气泡"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -64,17 +65,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.eab7baa4.bundle.js",
-      "sha256": "eab7baa408cb6e75b15abbad0351c256446833f6e69543d589578cbd1522f093",
-      "bytes": 562989,
+      "file": "bundles/boot.281fe32c.bundle.js",
+      "sha256": "281fe32c5918381a19a53fde4ff745e0380a901859f609e623dec9fc86b9d7c4",
+      "bytes": 564354,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.57747e6f.bundle.js",
-      "sha256": "57747e6fe672f8f5ed0adcd6e1156a242e6691be6a6fb6c9bad75361df3af613",
-      "bytes": 4776864,
+      "file": "bundles/phone-ui.2a3c41ba.bundle.js",
+      "sha256": "2a3c41bae75d22f73f3db0e60e1f6f54c3b01d35e9136c9bc79800755ac4aa70",
+      "bytes": 4822839,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -96,9 +97,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.34e2c74f.bundle.js",
-      "sha256": "34e2c74fde2c1a71798710ae2b3ac6aed996ecb3796a596a1449f6d70c1a8074",
-      "bytes": 8590222,
+      "file": "bundles/panel-core.4109c049.bundle.js",
+      "sha256": "4109c049643a762bc66746816272fecc48270cfb9cfdf7a002922513937cf400",
+      "bytes": 8618762,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -131,16 +132,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.7f384a56.json",
-      "sha256": "7f384a566390b7f211285acde78a6e14294830c904814953150c6edad4c08630",
+      "file": "bundles/worldbook.25bda7ef.json",
+      "sha256": "25bda7efd81ff11d56b218e382f9d7f5a4bb57e1bbb3ba541a035bd7b493f48e",
       "bytes": 2739669,
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.7e7406aa.json",
-      "sha256": "7e7406aa0d5478a0a900ff591a25004e978fd85db71f7536ce06c31efd66a976",
-      "bytes": 301271,
-      "version": "34.7",
+      "file": "bundles/card-shell.455e4bfb.json",
+      "sha256": "455e4bfb5f017dbdbc6ca8e244ce44dea7e14e2d7b6bea3f31da390476f29dd4",
+      "bytes": 301418,
+      "version": "34.8",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -155,5 +156,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "5/AzPmXdkBkef72Lqsn1u1dLykjAkg0eZvgN7ACrO9HodmouDXTUj7mr/KnMiWVjzizZdo9ZAatUovYGX70XIg=="
+  "sig": "WgTrJzUdEQTIvQYwUij9weiJ+MFeXP1K4YbfV2pCX0SAJY2sGxhliQGlXNxj8rBuYQinZM0E6GGxN8crIPlB7Q=="
 }
