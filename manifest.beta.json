@@ -2,17 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "34.6",
-  "buildId": "34.6-c1b8242c95",
-  "generatedAt": "2026-12-25T03:12:28.645Z",
+  "version": "34.7",
+  "buildId": "34.7-f15b1115f1",
+  "generatedAt": "2026-12-25T05:42:13.673Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复关闭Gal或老档在气泡模式下正文不自动生图的问题；修复智绘姬桥接在部分跨帧环境下未识别导致不生图的问题；彻底停用Gal引擎时在气泡、面板与小手机清晰告警并支持一键恢复；无插图的最新AI楼层右下角新增「生成本楼CG」按钮，跳过时弹出原因提示",
+  "changelogSummary": "修复连环任务错把常驻男角记成随机假名的问题；修复任务总结偶发把服饰地标当成人名写进记录；任务评价优先沿用剧情原名，不再凭空补随机假名；补齐暗派与多人连环任务的NPC姓名记录与撤回",
   "changelogItems": [
-    "修复关闭Gal或老档在气泡模式下正文不自动生图的问题",
-    "修复智绘姬桥接在部分跨帧环境下未识别导致不生图的问题",
-    "彻底停用Gal引擎时在气泡、面板与小手机清晰告警并支持一键恢复",
-    "无插图的最新AI楼层右下角新增「生成本楼CG」按钮，跳过时弹出原因提示"
+    "修复连环任务错把常驻男角记成随机假名的问题",
+    "修复任务总结偶发把服饰地标当成人名写进记录",
+    "任务评价优先沿用剧情原名，不再凭空补随机假名",
+    "补齐暗派与多人连环任务的NPC姓名记录与撤回"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.04dcfad5.bundle.js",
-      "sha256": "04dcfad5c6dd6d25870c139650417bd39f0557bd3985202421bce6eb68c9a56e",
-      "bytes": 8568599,
+      "file": "bundles/panel-core.34e2c74f.bundle.js",
+      "sha256": "34e2c74fde2c1a71798710ae2b3ac6aed996ecb3796a596a1449f6d70c1a8074",
+      "bytes": 8590222,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -131,16 +131,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.db9e108a.json",
-      "sha256": "db9e108a0e36962eef12e5ec7ddb822af1ff4c5b6cde2ae4c93f1a2f207d399f",
+      "file": "bundles/worldbook.7f384a56.json",
+      "sha256": "7f384a566390b7f211285acde78a6e14294830c904814953150c6edad4c08630",
       "bytes": 2739669,
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.9213cea2.json",
-      "sha256": "9213cea29103711b9e128184c98ab0008c1ff1c6be599b0ecbb7906bf9c14854",
-      "bytes": 301250,
-      "version": "34.6",
+      "file": "bundles/card-shell.7e7406aa.json",
+      "sha256": "7e7406aa0d5478a0a900ff591a25004e978fd85db71f7536ce06c31efd66a976",
+      "bytes": 301271,
+      "version": "34.7",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -155,5 +155,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "br47rYiEsbY4mbHf011ZGhMFGH2t2fjDsziQac/alPIRNMOfjbObyMUETIgUb1kz5Nh7sZ1IKRvfxr/rGXYAiA=="
+  "sig": "5/AzPmXdkBkef72Lqsn1u1dLykjAkg0eZvgN7ACrO9HodmouDXTUj7mr/KnMiWVjzizZdo9ZAatUovYGX70XIg=="
 }
