@@ -2,16 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "34.5",
-  "buildId": "34.5-c412b4ea31",
-  "generatedAt": "2026-12-24T14:04:55.625Z",
+  "version": "34.6",
+  "buildId": "34.6-c1b8242c95",
+  "generatedAt": "2026-12-25T03:12:28.645Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复老存档因旧AI立绘或置顶图导致气泡与Gal头像固定不变的问题，恢复动态表情切换；统一同类立绘压立绘、同类差分压差分规则，置顶默认图不再覆盖官方多表情差分；修复全由AI现画模式下Gal场景背景、立绘与历史CG仍可能误走官方图包的问题",
+  "changelogSummary": "修复关闭Gal或老档在气泡模式下正文不自动生图的问题；修复智绘姬桥接在部分跨帧环境下未识别导致不生图的问题；彻底停用Gal引擎时在气泡、面板与小手机清晰告警并支持一键恢复；无插图的最新AI楼层右下角新增「生成本楼CG」按钮，跳过时弹出原因提示",
   "changelogItems": [
-    "修复老存档因旧AI立绘或置顶图导致气泡与Gal头像固定不变的问题，恢复动态表情切换",
-    "统一同类立绘压立绘、同类差分压差分规则，置顶默认图不再覆盖官方多表情差分",
-    "修复全由AI现画模式下Gal场景背景、立绘与历史CG仍可能误走官方图包的问题"
+    "修复关闭Gal或老档在气泡模式下正文不自动生图的问题",
+    "修复智绘姬桥接在部分跨帧环境下未识别导致不生图的问题",
+    "彻底停用Gal引擎时在气泡、面板与小手机清晰告警并支持一键恢复",
+    "无插图的最新AI楼层右下角新增「生成本楼CG」按钮，跳过时弹出原因提示"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -71,9 +72,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.14badb0d.bundle.js",
-      "sha256": "14badb0d8dddcfe134d4a6a029dd0c372f61f4cc284a7500d906458557d8e468",
-      "bytes": 4758239,
+      "file": "bundles/phone-ui.57747e6f.bundle.js",
+      "sha256": "57747e6fe672f8f5ed0adcd6e1156a242e6691be6a6fb6c9bad75361df3af613",
+      "bytes": 4776864,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -95,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.12ddf429.bundle.js",
-      "sha256": "12ddf429dd896dd105e7a274bf8347ace2f6f94f133cf474bb9bc8aa79240109",
-      "bytes": 8561840,
+      "file": "bundles/panel-core.04dcfad5.bundle.js",
+      "sha256": "04dcfad5c6dd6d25870c139650417bd39f0557bd3985202421bce6eb68c9a56e",
+      "bytes": 8568599,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -111,9 +112,9 @@
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.5fbc93ac.bundle.js",
-      "sha256": "5fbc93ac907d01ddfd8b7967eb491f2e043ddb7c23c515ad3e50aa005a516714",
-      "bytes": 178500,
+      "file": "bundles/bubble-lite.52f2213b.bundle.js",
+      "sha256": "52f2213b6a890add187f325210d69bed334b68dd0dceafdebc5f617325d2d31c",
+      "bytes": 178614,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -130,16 +131,16 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.ff376c6a.json",
-      "sha256": "ff376c6a8ec327f156c7c631eb593368d6044b7484415d77a3c1a446fddd8de0",
+      "file": "bundles/worldbook.db9e108a.json",
+      "sha256": "db9e108a0e36962eef12e5ec7ddb822af1ff4c5b6cde2ae4c93f1a2f207d399f",
       "bytes": 2739669,
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.c9574ce5.json",
-      "sha256": "c9574ce5cba4e30f57638b08729c254655f0257605b6eb16b19c3f06945a14fb",
-      "bytes": 301324,
-      "version": "34.5",
+      "file": "bundles/card-shell.9213cea2.json",
+      "sha256": "9213cea29103711b9e128184c98ab0008c1ff1c6be599b0ecbb7906bf9c14854",
+      "bytes": 301250,
+      "version": "34.6",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -154,5 +155,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "Ft9/dShsXZUsk4NooQAi1V9nUnvqBCZANo6KersCfzZeBfB++BOX2TT6VtlBiOIQLFuVi7Y/HLeUADwk3p4yTQ=="
+  "sig": "br47rYiEsbY4mbHf011ZGhMFGH2t2fjDsziQac/alPIRNMOfjbObyMUETIgUb1kz5Nh7sZ1IKRvfxr/rGXYAiA=="
 }
