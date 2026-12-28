@@ -2,15 +2,16 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "35.1",
-  "buildId": "35.1-e962107893",
-  "generatedAt": "2026-12-27T15:28:41.921Z",
+  "version": "35.2",
+  "buildId": "35.2-4ff20c906f",
+  "generatedAt": "2026-12-28T05:41:03.276Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复电脑上打开银麒后，酒馆顶部按钮消失的问题；手机上切换到其他角色卡后，提示框会恢复原来的样式",
+  "changelogSummary": "云端官方图库新增 519 张高清立绘（总数升至 7809 张），重点补齐林知意高阶换装与多情绪差分；同步扩充苏曼、沈若兰、宋以薇、方若琳、李婉柔、林安然及神宠角色多套造型与表情立绘；全量新增立绘均按实际画面严格分级标注，并升级云图发布校验保障加载稳定不丢图",
   "changelogItems": [
-    "修复电脑上打开银麒后，酒馆顶部按钮消失的问题",
-    "手机上切换到其他角色卡后，提示框会恢复原来的样式"
+    "云端官方图库新增 519 张高清立绘（总数升至 7809 张），重点补齐林知意高阶换装与多情绪差分",
+    "同步扩充苏曼、沈若兰、宋以薇、方若琳、李婉柔、林安然及神宠角色多套造型与表情立绘",
+    "全量新增立绘均按实际画面严格分级标注，并升级云图发布校验保障加载稳定不丢图"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -94,8 +95,8 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.f3858bb0.bundle.js",
-      "sha256": "f3858bb0fa67660b6e55738229ea6a441a6c19de641503553cf96b9074cdf9c4",
+      "file": "bundles/panel-core.a624158c.bundle.js",
+      "sha256": "a624158c03b027feaca564fb8d874dbc351b0ffaf68583ef1019661d84493e6a",
       "bytes": 8776776,
       "compatApi": 1,
       "critical": true,
@@ -129,8 +130,8 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.4f448232.json",
-      "sha256": "4f4482324b1f8feadfcb727ea51b54b4ebe7b8adb64c6bdaa4671e0d987f0e96",
+      "file": "bundles/worldbook.9279e85d.json",
+      "sha256": "9279e85df97ac2897fdd7428d86e2a6e6b2f0ecd9773a9639d82a9bcf4392a2d",
       "bytes": 2739378,
       "entryCount": 185
     },
@@ -140,10 +141,10 @@
       "bytes": 424798
     },
     "cardShell": {
-      "file": "bundles/card-shell.b4b247ec.json",
-      "sha256": "b4b247eca93b6d5706e3567c09de3249c538e715a394d0d5a7d24f3ec08390c1",
-      "bytes": 307586,
-      "version": "35.1",
+      "file": "bundles/card-shell.2637b541.json",
+      "sha256": "2637b541f76acf71a98b38f0cb1f950d7b322379f09b9718ec53d3d0a6fc19f9",
+      "bytes": 306734,
+      "version": "35.2",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -153,10 +154,10 @@
       "nsfwMirrors": [
         "https://nsfw.66008822.xyz"
       ],
-      "catalogFile": "v2/catalog/runtime_catalog.f67ad1fe.json",
-      "catalogSha256": "f67ad1fe8c914acd98efc566f16ea7095ca607d0ef94f3086a88d8891d414fe8",
-      "assetCount": 7290
+      "catalogFile": "v2/catalog/runtime_catalog.85647ad9.json",
+      "catalogSha256": "85647ad937aa4ffdbc1a25e1cf1ed7698bdf52f39453a1bc3f7fd58b82e315a2",
+      "assetCount": 7809
     }
   },
-  "sig": "dQtW8ZOU2T0byW5tk2itit4FkTj9rVg2ftQjMTPtgivmk/q+xs4Z+jYoIJPUUucu5gZodlhA29R1Eh4CEaK5lQ=="
+  "sig": "9O8C8Dgp+KGEKW8fyEb/2+yQ1imYSCmGiKPDjQ5N0u0s+IDoobL4fpDrAY00QDQdEmLoTP6ljEOlaD2LvFvzBA=="
 }
