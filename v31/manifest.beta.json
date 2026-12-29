@@ -2,18 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "35.3",
-  "buildId": "35.3-88d9181cd5",
-  "generatedAt": "2026-12-29T03:38:52.579Z",
+  "version": "35.4",
+  "buildId": "35.4-f0664693d7",
+  "generatedAt": "2026-12-29T18:22:07.883Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复电脑端小手机按钮闲置后第一次点不中、部分弹窗按 Esc 关不掉的问题；修复世界推演中部分记录删不掉，以及编年纪事和摘要没有正确归档的问题；优化高楼层气泡显示、连续续写加载和切换聊天时的读取稳定性，减少卡顿；修复林鸿盛与林安然部分称谓显示错误，修正梅园宿舍与北岸步行街定位；修复检查更新异常回滚判断与多弹窗遮挡问题，云端热更新与提示更稳",
+  "changelogSummary": "修复开局预设删除复活与环境自检误报云端未配置的问题；修复流畅模式部分弹窗仍带模糊，电脑端新增画面流畅档开关；生图设置首层开放分类型模型与可选重绘升级NAI5，默认配置不变；修复往生会剧情跳阶段、情敌换目标穿透纯爱锁与部分商店说明错漏；补齐失忌五档官方立绘、通讯录六组分类并修复推演跳转地图链路",
   "changelogItems": [
-    "修复电脑端小手机按钮闲置后第一次点不中、部分弹窗按 Esc 关不掉的问题",
-    "修复世界推演中部分记录删不掉，以及编年纪事和摘要没有正确归档的问题",
-    "优化高楼层气泡显示、连续续写加载和切换聊天时的读取稳定性，减少卡顿",
-    "修复林鸿盛与林安然部分称谓显示错误，修正梅园宿舍与北岸步行街定位",
-    "修复检查更新异常回滚判断与多弹窗遮挡问题，云端热更新与提示更稳"
+    "修复开局预设删除复活与环境自检误报云端未配置的问题",
+    "修复流畅模式部分弹窗仍带模糊，电脑端新增画面流畅档开关",
+    "生图设置首层开放分类型模型与可选重绘升级NAI5，默认配置不变",
+    "修复往生会剧情跳阶段、情敌换目标穿透纯爱锁与部分商店说明错漏",
+    "补齐失忌五档官方立绘、通讯录六组分类并修复推演跳转地图链路"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -65,17 +65,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.cb90a8f8.bundle.js",
-      "sha256": "cb90a8f8f5ccfc05aca3bdaf0bc31e69760158c9ee252f4d36524ae5c3fb14d1",
-      "bytes": 574854,
+      "file": "bundles/boot.ad915780.bundle.js",
+      "sha256": "ad91578038273fbbf7f1076a5bbceb23f093478fafc40b08ab06fbbfdb4ccf30",
+      "bytes": 585021,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.86bc9a82.bundle.js",
-      "sha256": "86bc9a829cb4bc27a5360f4b64bb4e78418e0dbc8827d46724e127cc8c76af4b",
-      "bytes": 5033020,
+      "file": "bundles/phone-ui.7e71bf0b.bundle.js",
+      "sha256": "7e71bf0bf08971c1c9c3e6924ec03a38fb1ab1fac0174ae150448d6dd33c5c40",
+      "bytes": 5096621,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -89,33 +89,33 @@
       "lazy": true
     },
     "simulation-upstream": {
-      "file": "bundles/simulation-upstream.7c66e198.bundle.js",
-      "sha256": "7c66e198b783b4184e425ec0b636a45583124bd74e55e8f9cde0c70b62ceaa81",
-      "bytes": 2589174,
+      "file": "bundles/simulation-upstream.8d446f4a.bundle.js",
+      "sha256": "8d446f4ab2ee05b663d355ac2382cf0b83c7c17f531d4e0235bdfe38a69dac32",
+      "bytes": 2687166,
       "compatApi": 1,
       "critical": false,
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.9b921ac3.bundle.js",
-      "sha256": "9b921ac32b25babf673a2e870baf9c39268b058cd6ed4d914904426d400a2113",
-      "bytes": 8817666,
+      "file": "bundles/panel-core.90af51ce.bundle.js",
+      "sha256": "90af51ce36ef98e64053fb7a98f9801665715088eec2b42fe644bea0a65595d2",
+      "bytes": 9185390,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.cbee2887.bundle.js",
-      "sha256": "cbee28870d7619ed11d7c2de26c1f7770d2a383e11baf43ceefa6607292780bd",
-      "bytes": 233205,
+      "file": "bundles/dialogue-v71.fb072398.bundle.js",
+      "sha256": "fb0723980bf990cf54465e10327dfb09d1f0dea03d0fe6171bb0671b25a3cc1c",
+      "bytes": 233615,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.c4745486.bundle.js",
-      "sha256": "c47454861e2851586a36590818f1d7ad016b865b40e731e46f9363e3a8fc90a3",
-      "bytes": 195797,
+      "file": "bundles/bubble-lite.e3eb1905.bundle.js",
+      "sha256": "e3eb19055a1b78e316f0925a560b63cf674db31920073d4e4c8ab617077e70fc",
+      "bytes": 197657,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -132,9 +132,9 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.769c1760.json",
-      "sha256": "769c1760d9c258c915152af7c1b2fe9192792ad1b91a6a07e97db63394323b29",
-      "bytes": 2739907,
+      "file": "bundles/worldbook.04ff669d.json",
+      "sha256": "04ff669d6ba7502ea850ed380266bd11b83328556bc63695f64818f0c82d7bc2",
+      "bytes": 2743076,
       "entryCount": 185
     },
     "defaultAvatars": {
@@ -143,10 +143,10 @@
       "bytes": 424798
     },
     "cardShell": {
-      "file": "bundles/card-shell.7710e837.json",
-      "sha256": "7710e8379efd3153204c1e3519a93f193e5ecc3c964b9471319dc0329d37eefe",
-      "bytes": 306785,
-      "version": "35.3",
+      "file": "bundles/card-shell.2d02c500.json",
+      "sha256": "2d02c5002ee72835aab8df53123318c97f18e4f7c6c41549e2ae0aebb6aef5bd",
+      "bytes": 306701,
+      "version": "35.4",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -161,5 +161,5 @@
       "assetCount": 7809
     }
   },
-  "sig": "Yx4cN6BKsXmnzjDlUqji1vu4bs4zg07H2LNW4F2KRziwjZV+0J3uqLQXinp4UrYG4vIz4ZHoKE1ftveyMvHe/A=="
+  "sig": "WR/mE3NVQhMkbJCNJCxgb7F/jVtI230mfGuZ2ekR2js4bhgM3cyRVwuz8H6LDj4VkcpHzNtpu225XXYZR0DK3w=="
 }
