@@ -2,16 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "35.2",
-  "buildId": "35.2-4ff20c906f",
-  "generatedAt": "2026-12-28T05:41:03.276Z",
+  "version": "35.3",
+  "buildId": "35.3-88d9181cd5",
+  "generatedAt": "2026-12-29T03:38:52.579Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "云端官方图库新增 519 张高清立绘（总数升至 7809 张），重点补齐林知意高阶换装与多情绪差分；同步扩充苏曼、沈若兰、宋以薇、方若琳、李婉柔、林安然及神宠角色多套造型与表情立绘；全量新增立绘均按实际画面严格分级标注，并升级云图发布校验保障加载稳定不丢图",
+  "changelogSummary": "修复电脑端小手机按钮闲置后第一次点不中、部分弹窗按 Esc 关不掉的问题；修复世界推演中部分记录删不掉，以及编年纪事和摘要没有正确归档的问题；优化高楼层气泡显示、连续续写加载和切换聊天时的读取稳定性，减少卡顿；修复林鸿盛与林安然部分称谓显示错误，修正梅园宿舍与北岸步行街定位；修复检查更新异常回滚判断与多弹窗遮挡问题，云端热更新与提示更稳",
   "changelogItems": [
-    "云端官方图库新增 519 张高清立绘（总数升至 7809 张），重点补齐林知意高阶换装与多情绪差分",
-    "同步扩充苏曼、沈若兰、宋以薇、方若琳、李婉柔、林安然及神宠角色多套造型与表情立绘",
-    "全量新增立绘均按实际画面严格分级标注，并升级云图发布校验保障加载稳定不丢图"
+    "修复电脑端小手机按钮闲置后第一次点不中、部分弹窗按 Esc 关不掉的问题",
+    "修复世界推演中部分记录删不掉，以及编年纪事和摘要没有正确归档的问题",
+    "优化高楼层气泡显示、连续续写加载和切换聊天时的读取稳定性，减少卡顿",
+    "修复林鸿盛与林安然部分称谓显示错误，修正梅园宿舍与北岸步行街定位",
+    "修复检查更新异常回滚判断与多弹窗遮挡问题，云端热更新与提示更稳"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -63,17 +65,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.156364c4.bundle.js",
-      "sha256": "156364c4eb9001c35e2da36f4abd0fb884233854b03d0a1b9cc40061ff424783",
-      "bytes": 572180,
+      "file": "bundles/boot.cb90a8f8.bundle.js",
+      "sha256": "cb90a8f8f5ccfc05aca3bdaf0bc31e69760158c9ee252f4d36524ae5c3fb14d1",
+      "bytes": 574854,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.09dd6eaa.bundle.js",
-      "sha256": "09dd6eaa9f8f5de7ce49406ce5de58236755216dae72b9b36011c2b5905a2714",
-      "bytes": 5005873,
+      "file": "bundles/phone-ui.86bc9a82.bundle.js",
+      "sha256": "86bc9a829cb4bc27a5360f4b64bb4e78418e0dbc8827d46724e127cc8c76af4b",
+      "bytes": 5033020,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -87,33 +89,33 @@
       "lazy": true
     },
     "simulation-upstream": {
-      "file": "bundles/simulation-upstream.3d1d3957.bundle.js",
-      "sha256": "3d1d3957045f27b2f182324fcd52099d9cf60c715f1046156085ad5850748d90",
-      "bytes": 2588188,
+      "file": "bundles/simulation-upstream.7c66e198.bundle.js",
+      "sha256": "7c66e198b783b4184e425ec0b636a45583124bd74e55e8f9cde0c70b62ceaa81",
+      "bytes": 2589174,
       "compatApi": 1,
       "critical": false,
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.a624158c.bundle.js",
-      "sha256": "a624158c03b027feaca564fb8d874dbc351b0ffaf68583ef1019661d84493e6a",
-      "bytes": 8776776,
+      "file": "bundles/panel-core.9b921ac3.bundle.js",
+      "sha256": "9b921ac32b25babf673a2e870baf9c39268b058cd6ed4d914904426d400a2113",
+      "bytes": 8817666,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.122e6335.bundle.js",
-      "sha256": "122e633586df6d2c062f113f174fd07bce83ed4f51eec1866455cbb297b66d50",
-      "bytes": 233139,
+      "file": "bundles/dialogue-v71.cbee2887.bundle.js",
+      "sha256": "cbee28870d7619ed11d7c2de26c1f7770d2a383e11baf43ceefa6607292780bd",
+      "bytes": 233205,
       "compatApi": 1,
       "critical": false,
       "lazy": false
     },
     "bubble-lite": {
-      "file": "bundles/bubble-lite.8182a4ea.bundle.js",
-      "sha256": "8182a4eaf63d2a5bf9060ea1a21323cb32507db280b2cd09e0728af7a514ebee",
-      "bytes": 195713,
+      "file": "bundles/bubble-lite.c4745486.bundle.js",
+      "sha256": "c47454861e2851586a36590818f1d7ad016b865b40e731e46f9363e3a8fc90a3",
+      "bytes": 195797,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -130,9 +132,9 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.9279e85d.json",
-      "sha256": "9279e85df97ac2897fdd7428d86e2a6e6b2f0ecd9773a9639d82a9bcf4392a2d",
-      "bytes": 2739378,
+      "file": "bundles/worldbook.769c1760.json",
+      "sha256": "769c1760d9c258c915152af7c1b2fe9192792ad1b91a6a07e97db63394323b29",
+      "bytes": 2739907,
       "entryCount": 185
     },
     "defaultAvatars": {
@@ -141,10 +143,10 @@
       "bytes": 424798
     },
     "cardShell": {
-      "file": "bundles/card-shell.2637b541.json",
-      "sha256": "2637b541f76acf71a98b38f0cb1f950d7b322379f09b9718ec53d3d0a6fc19f9",
-      "bytes": 306734,
-      "version": "35.2",
+      "file": "bundles/card-shell.7710e837.json",
+      "sha256": "7710e8379efd3153204c1e3519a93f193e5ecc3c964b9471319dc0329d37eefe",
+      "bytes": 306785,
+      "version": "35.3",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -159,5 +161,5 @@
       "assetCount": 7809
     }
   },
-  "sig": "3wI/un21MsUnXA+iYMbcX6zQWZ8L3Dp0uqep6cuw7vP0VfNitkw5Dt7Y6c11PFN3PdP5QKQRm1B+PFB9aMnobQ=="
+  "sig": "f0n8HaJJCELS3ev6sE/nywEix7ygoXvh/s6iTTwFS/rhEPf65oTZM6TJvhdvhJ2CcVE3NUMzUdyAWnxxaiurkQ=="
 }
