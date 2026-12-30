@@ -2,18 +2,18 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "35.4",
-  "buildId": "35.4-f0664693d7",
-  "generatedAt": "2026-12-29T18:22:07.883Z",
+  "version": "35.5",
+  "buildId": "35.5-651263c61d",
+  "generatedAt": "2026-12-30T08:17:09.511Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复开局预设删除复活与环境自检误报云端未配置的问题；修复流畅模式部分弹窗仍带模糊，电脑端新增画面流畅档开关；生图设置首层开放分类型模型与可选重绘升级NAI5，默认配置不变；修复往生会剧情跳阶段、情敌换目标穿透纯爱锁与部分商店说明错漏；补齐失忌五档官方立绘、通讯录六组分类并修复推演跳转地图链路",
+  "changelogSummary": "大幅提升长篇剧情的记忆容量，让久远的往事更容易被想起；记忆容量现在可以自由填写，不再限制在五万以内；修复查看记忆设置时可能意外改变原有配置的问题；修复重新生成回复时未发送的草稿干扰剧情记忆的问题；修复开启重绘升级后部分图片仍使用旧模型的问题",
   "changelogItems": [
-    "修复开局预设删除复活与环境自检误报云端未配置的问题",
-    "修复流畅模式部分弹窗仍带模糊，电脑端新增画面流畅档开关",
-    "生图设置首层开放分类型模型与可选重绘升级NAI5，默认配置不变",
-    "修复往生会剧情跳阶段、情敌换目标穿透纯爱锁与部分商店说明错漏",
-    "补齐失忌五档官方立绘、通讯录六组分类并修复推演跳转地图链路"
+    "大幅提升长篇剧情的记忆容量，让久远的往事更容易被想起",
+    "记忆容量现在可以自由填写，不再限制在五万以内",
+    "修复查看记忆设置时可能意外改变原有配置的问题",
+    "修复重新生成回复时未发送的草稿干扰剧情记忆的问题",
+    "修复开启重绘升级后部分图片仍使用旧模型的问题"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -73,9 +73,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.7e71bf0b.bundle.js",
-      "sha256": "7e71bf0bf08971c1c9c3e6924ec03a38fb1ab1fac0174ae150448d6dd33c5c40",
-      "bytes": 5096621,
+      "file": "bundles/phone-ui.469175b1.bundle.js",
+      "sha256": "469175b1c8edf6c56ff29d347e2fd76d97cbf71d20ef896a3360b519124076a6",
+      "bytes": 5097719,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -97,9 +97,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.90af51ce.bundle.js",
-      "sha256": "90af51ce36ef98e64053fb7a98f9801665715088eec2b42fe644bea0a65595d2",
-      "bytes": 9185390,
+      "file": "bundles/panel-core.e901f597.bundle.js",
+      "sha256": "e901f59744925d711b65ae9360a93d60882f646c77d785eeec2e1d05328d80b5",
+      "bytes": 9227874,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -132,9 +132,9 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.04ff669d.json",
-      "sha256": "04ff669d6ba7502ea850ed380266bd11b83328556bc63695f64818f0c82d7bc2",
-      "bytes": 2743076,
+      "file": "bundles/worldbook.5d880051.json",
+      "sha256": "5d880051682978af117b784ebfeaed5069a3939e3b245731e7b5457afa34db15",
+      "bytes": 2743491,
       "entryCount": 185
     },
     "defaultAvatars": {
@@ -143,10 +143,10 @@
       "bytes": 424798
     },
     "cardShell": {
-      "file": "bundles/card-shell.2d02c500.json",
-      "sha256": "2d02c5002ee72835aab8df53123318c97f18e4f7c6c41549e2ae0aebb6aef5bd",
-      "bytes": 306701,
-      "version": "35.4",
+      "file": "bundles/card-shell.35a1b1f8.json",
+      "sha256": "35a1b1f8d30d57d4fb52a8e686a3958d02f3207d6456d58da495d343bfe8e862",
+      "bytes": 306772,
+      "version": "35.5",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -161,5 +161,5 @@
       "assetCount": 7809
     }
   },
-  "sig": "1RmbjXufuU7NTumRxtQx92xvxarSpAxkd1QCznlK04By2Ne3ncO1dBsq60jjHTlkMjMipHLlBwAuMpqY+P7aiQ=="
+  "sig": "ztM4bqG6hrQa01kcRv6B7IqmhQf91Ok68MIDEWSlFYNQ2h9rkrRer+8ip1sw7ZLarI2NclNigh985BDh/PfUMQ=="
 }
