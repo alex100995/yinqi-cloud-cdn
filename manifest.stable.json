@@ -2,17 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "stable",
-  "version": "35.6",
-  "buildId": "35.6-c54850a4ea",
-  "generatedAt": "2026-12-30T18:11:49.576Z",
+  "version": "35.7",
+  "buildId": "35.7-81d67ad152",
+  "generatedAt": "2027-01-01T18:35:53.916Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "补齐正文重画失败重试和立绘馆重绘时自动升级 NAI 5 的支持；修复部分老存档或空缓存下跨聊天同步重绘升级开关不生效的问题；保持首张自动生成图片的原有模型设置不被误升级；优化云端更新发布后的线路刷新时机，减少新版本更新提示延迟",
+  "changelogSummary": "修复手机端本地反代保存失败问题，本机回环地址可免填密钥并直接显示保存状态；修复开局日期与末日倒计时卡在29天不推进的问题，兼容常见日期写法自动同步；明确林知意公开暴露任务受外人刺激时的堕落度结算，旧存档直接热更无需重开；优化正文与小手机插图的人物视线表现，非自拍或对视画面减少刻意盯镜头",
   "changelogItems": [
-    "补齐正文重画失败重试和立绘馆重绘时自动升级 NAI 5 的支持",
-    "修复部分老存档或空缓存下跨聊天同步重绘升级开关不生效的问题",
-    "保持首张自动生成图片的原有模型设置不被误升级",
-    "优化云端更新发布后的线路刷新时机，减少新版本更新提示延迟"
+    "修复手机端本地反代保存失败问题，本机回环地址可免填密钥并直接显示保存状态",
+    "修复开局日期与末日倒计时卡在29天不推进的问题，兼容常见日期写法自动同步",
+    "明确林知意公开暴露任务受外人刺激时的堕落度结算，旧存档直接热更无需重开",
+    "优化正文与小手机插图的人物视线表现，非自拍或对视画面减少刻意盯镜头"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -55,26 +55,26 @@
       "baseSeedFallback": true
     },
     "value-guard": {
-      "file": "bundles/value-guard.7eafd037.bundle.js",
-      "sha256": "7eafd037d40b2c8ecedc8ae100b46670e0b2d24cee26143a823b7d9538aaefa4",
-      "bytes": 150140,
+      "file": "bundles/value-guard.d9badfce.bundle.js",
+      "sha256": "d9badfce472a5459308bc1a19a5aa1feeb42eb4a960d91e2179de5946265b818",
+      "bytes": 150423,
       "compatApi": 1,
       "critical": false,
       "lazy": false,
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.ad915780.bundle.js",
-      "sha256": "ad91578038273fbbf7f1076a5bbceb23f093478fafc40b08ab06fbbfdb4ccf30",
-      "bytes": 585021,
+      "file": "bundles/boot.80029455.bundle.js",
+      "sha256": "80029455bea78491eab0451ab159bcdef3192fcf67e4e3db2760c01a0a96c546",
+      "bytes": 585579,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.861ab890.bundle.js",
-      "sha256": "861ab890e6bb014d3ca080e89ea1658500d4e3b6f6c5166cde969ae9282f5de8",
-      "bytes": 5099125,
+      "file": "bundles/phone-ui.06456656.bundle.js",
+      "sha256": "06456656a53c32e663837d68cd9b0c4bfdfbb9f1f48bc29007696365b27d6ba8",
+      "bytes": 5108210,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.10abe1ec.bundle.js",
-      "sha256": "10abe1ec90c73d85ad6172854901dc2ed143b7cde63ace5bb4066e40b147d157",
-      "bytes": 9236434,
+      "file": "bundles/panel-core.77c6ebaf.bundle.js",
+      "sha256": "77c6ebafe0359cd6b20276a9f6bc8b6acdad2c022ad75a0322cf023439d31795",
+      "bytes": 9239096,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -131,9 +131,9 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.edc59810.json",
-      "sha256": "edc59810fd4caf9e14af03a12540e12388b26eb7d48e20fa0afd8318b92b6fad",
-      "bytes": 2743491,
+      "file": "bundles/worldbook.9cb44bd9.json",
+      "sha256": "9cb44bd91c14de188226cc25df5e8bb5198a54509a62bd234f7d10a66233004f",
+      "bytes": 2744717,
       "entryCount": 185
     },
     "defaultAvatars": {
@@ -142,10 +142,10 @@
       "bytes": 424798
     },
     "cardShell": {
-      "file": "bundles/card-shell.e9d87c76.json",
-      "sha256": "e9d87c763e0332b2d3bb7fb9a8851ad30130c205177d6b7b9c63876e42763504",
-      "bytes": 306903,
-      "version": "35.6",
+      "file": "bundles/card-shell.a5c0214f.json",
+      "sha256": "a5c0214ff3b60b2eaca54f0d1336a3013f72ffee9306b39cd3899e2cd67d792a",
+      "bytes": 307343,
+      "version": "35.7",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -160,5 +160,5 @@
       "assetCount": 7809
     }
   },
-  "sig": "kSKj/hg/ThF9OysacEEQnIWgo0sbW6NBWPr2tLZx/yIugAPCl/YuZ/I/ena3p6uH0V45pOYnb1w9hjqKBkT2ow=="
+  "sig": "fDBSL3L9zMDjNGguU9RnLVTecvn7uAcjZsuJxqReB97ySCruuJZbhkg142bfRulu+aIXBK8DpvnUcsHhWJEpNg=="
 }
