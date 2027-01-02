@@ -2,17 +2,17 @@
   "schema": "yinqi-cloud-manifest/v1",
   "schemaEpoch": "v31",
   "channel": "beta",
-  "version": "35.7",
-  "buildId": "35.7-81d67ad152",
-  "generatedAt": "2027-01-01T18:35:53.916Z",
+  "version": "35.8",
+  "buildId": "35.8-523e6e675d",
+  "generatedAt": "2027-01-02T07:20:45.397Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "修复手机端本地反代保存失败问题，本机回环地址可免填密钥并直接显示保存状态；修复开局日期与末日倒计时卡在29天不推进的问题，兼容常见日期写法自动同步；明确林知意公开暴露任务受外人刺激时的堕落度结算，旧存档直接热更无需重开；优化正文与小手机插图的人物视线表现，非自拍或对视画面减少刻意盯镜头",
+  "changelogSummary": "修复手机原生酒馆商城详情关闭钮被挡与背包装备点不动的问题；修复手机原生酒馆系统栏切到底部后消失且无法恢复的问题；优化 Gal 阅读器默认文字对比度并保留原有透明度滑块调节；增强小猫预设与中文思考标签清洗并明确任务百分制评分说明",
   "changelogItems": [
-    "修复手机端本地反代保存失败问题，本机回环地址可免填密钥并直接显示保存状态",
-    "修复开局日期与末日倒计时卡在29天不推进的问题，兼容常见日期写法自动同步",
-    "明确林知意公开暴露任务受外人刺激时的堕落度结算，旧存档直接热更无需重开",
-    "优化正文与小手机插图的人物视线表现，非自拍或对视画面减少刻意盯镜头"
+    "修复手机原生酒馆商城详情关闭钮被挡与背包装备点不动的问题",
+    "修复手机原生酒馆系统栏切到底部后消失且无法恢复的问题",
+    "优化 Gal 阅读器默认文字对比度并保留原有透明度滑块调节",
+    "增强小猫预设与中文思考标签清洗并明确任务百分制评分说明"
   ],
   "requiresPreinstalledMvu": false,
   "offlineRecovery": {
@@ -64,17 +64,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.80029455.bundle.js",
-      "sha256": "80029455bea78491eab0451ab159bcdef3192fcf67e4e3db2760c01a0a96c546",
-      "bytes": 585579,
+      "file": "bundles/boot.22c5a4bc.bundle.js",
+      "sha256": "22c5a4bc8360b9c2f0be30a94fecb6e356b546c7ffc3a6ad5835a21f274e04bf",
+      "bytes": 588026,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.06456656.bundle.js",
-      "sha256": "06456656a53c32e663837d68cd9b0c4bfdfbb9f1f48bc29007696365b27d6ba8",
-      "bytes": 5108210,
+      "file": "bundles/phone-ui.f7d334ae.bundle.js",
+      "sha256": "f7d334ae3668ebc982b5adea72f0af5bc5526650c2352d955d6b4a47b6d6abf2",
+      "bytes": 5109422,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.77c6ebaf.bundle.js",
-      "sha256": "77c6ebafe0359cd6b20276a9f6bc8b6acdad2c022ad75a0322cf023439d31795",
-      "bytes": 9239096,
+      "file": "bundles/panel-core.331adc31.bundle.js",
+      "sha256": "331adc31994f35e5cec450ddeb33dc8c044bedeea8862a753fc427cebf419c0c",
+      "bytes": 9247029,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -131,8 +131,8 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.9cb44bd9.json",
-      "sha256": "9cb44bd91c14de188226cc25df5e8bb5198a54509a62bd234f7d10a66233004f",
+      "file": "bundles/worldbook.4c529336.json",
+      "sha256": "4c52933624d2cc9088549735d12c42f0c8e7b661d833c5c8e005bffd91ed692e",
       "bytes": 2744717,
       "entryCount": 185
     },
@@ -142,10 +142,10 @@
       "bytes": 424798
     },
     "cardShell": {
-      "file": "bundles/card-shell.a5c0214f.json",
-      "sha256": "a5c0214ff3b60b2eaca54f0d1336a3013f72ffee9306b39cd3899e2cd67d792a",
-      "bytes": 307343,
-      "version": "35.7",
+      "file": "bundles/card-shell.1704dace.json",
+      "sha256": "1704dace3f9ef156618270676351afb918fa1c56bfa58d520129ac9ba58d2e79",
+      "bytes": 307373,
+      "version": "35.8",
       "regexCount": 34
     },
     "cloudMedia": {
@@ -160,5 +160,5 @@
       "assetCount": 7809
     }
   },
-  "sig": "I5sg1EIi+oDQIqebmuvzGpaAtgKDSuTZF9A4ahRINLoPMdCki7RVKLPEs9aM7nQd8+0L6TOnK5FUeK5HGaFmaA=="
+  "sig": "dEAzqyhbMcESgCYFbOoKXOuirdybN/zUSnxJXwk6W5nDQsZ4HfM1xHTqHbVnwyrYJpGgj065Px5Fon2xer825w=="
 }
